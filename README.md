@@ -1,5 +1,7 @@
 # BISSO
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24691748.svg)](https://doi.org/10.5281/zenodo.24691748)
+
 **Verifica visiva e verificabile della coerenza di fascicoli, offerte di gara e manoscritti.**
 
 > *English summary.* BISSO checks the internal and cross-document consistency of administrative files, tenders and
@@ -360,3 +362,12 @@ Vedi [CITATION.cff](CITATION.cff). Ogni versione pubblicata su GitHub viene arch
 ## Licenza
 
 [EUPL-1.2](LICENSE).
+
+## How to cite
+
+> Patti, F. P. (2026). *BISSO: verifiable visual consistency checking of administrative files, tenders and manuscripts* (Version 0.15.1) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.24691748
+
+The DOI above always resolves to the latest version; each release also has its own DOI on Zenodo
+(0.15.1: https://doi.org/10.5281/zenodo.24691749). Citation metadata are in `CITATION.cff` (GitHub: *Cite this
+repository*).
