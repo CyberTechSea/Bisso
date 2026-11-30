@@ -101,7 +101,7 @@ def test_gui_prepara_caso(tmp_path):
                          {"id": "old", "nome": "old.md", "ruolo": "versione_precedente", "versione_di": "rel"}],
            "rilevatori": ["rinvii"], "requisiti": "R1 | Titolo | frase attesa\nR2 | Altro | x; y | facoltativo"}
     cart = prepara_caso(tmp_path, cfg, {"rel.md": b"testo", "old.md": b"testo vecchio"})
-    c = json.loads((cart / "caso.json").read_text())
+    c = json.loads((cart / "caso.json").read_text(encoding="utf-8"))
     assert c["documenti"]["old"]["versione_di"] == "rel" and c["requisiti"][1]["obbligatorio"] is False
     assert c["requisiti"][1]["cerca"] == ["x", "y"]
     with pytest.raises(ValueError):

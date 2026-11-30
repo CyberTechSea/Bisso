@@ -70,7 +70,7 @@ def test_parita_python_js():
     prog = codice + ";const C=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(C.map(([q,t])=>{" \
         "const s=BISSO_CONFRONTO.sellers(q,t),j=BISSO_CONFRONTO.jaccard(q,t),qn=BISSO_CONFRONTO.normalizza(q);" \
         "return [s.punteggio,j.punteggio,BISSO_CONFRONTO.ancora(qn,t,s.inizio,s.fine)]})))"
-    out = json.loads(subprocess.run(["node", "-e", prog], input=json.dumps(casi), capture_output=True, text=True, check=True).stdout)
+    out = json.loads(subprocess.run(["node", "-e", prog], input=json.dumps(casi), capture_output=True, text=True, encoding="utf-8", errors="replace", check=True).stdout)
     for (q, t), (ps, pj, anc) in zip(casi, out):
         es = sellers(q, t)
         assert abs(es.punteggio - ps) < 1e-9, (q, t)

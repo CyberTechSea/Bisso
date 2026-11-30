@@ -43,7 +43,7 @@ def _pdf(path: Path, ocr: bool = True, lingua: str = "ita+eng") -> list[str]:
     verificabile, ma il report segnala che quelle pagine vengono da un riconoscimento ottico.
     """
     if shutil.which("pdftotext"):
-        out = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True, check=True).stdout
+        out = subprocess.run(["pdftotext", "-enc", "UTF-8", "-layout", str(path), "-"], capture_output=True, text=True, encoding="utf-8", errors="replace", check=True).stdout
         pagine = out.split("\f")
         pagine = pagine[:-1] if pagine and not pagine[-1].strip() else pagine
     else:
@@ -57,7 +57,7 @@ def _pdf(path: Path, ocr: bool = True, lingua: str = "ita+eng") -> list[str]:
                 base = Path(tmp) / f"p{i + 1}"
                 subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", "-f", str(i + 1), "-l", str(i + 1),
                                 "-singlefile", str(path), str(base)], check=True, capture_output=True)
-                r = subprocess.run(["tesseract", str(base) + ".png", "-", "-l", lingua], capture_output=True, text=True)
+                r = subprocess.run(["tesseract", str(base) + ".png", "-", "-l", lingua], capture_output=True, text=True, encoding="utf-8", errors="replace")
                 if r.returncode == 0 and r.stdout.strip():
                     pagine[i] = r.stdout
                     OCR_PAGINE.setdefault(str(path), []).append(i + 1)

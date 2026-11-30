@@ -129,12 +129,12 @@ def test_vetrina(tmp_path):
     from bisso.vetrina import costruisci
     c = tmp_path / "gare" / "x"
     (c / "esiti").mkdir(parents=True)
-    (c / "caso.json").write_text(json.dumps({"titolo": "Gara X", "categoria": "gare", "nota": "prova"}))
+    (c / "caso.json").write_text(json.dumps({"titolo": "Gara X", "categoria": "gare", "nota": "prova"}), encoding="utf-8")
     (c / "esiti" / "risultati.json").write_text(json.dumps({"bisso": "0.7.0", "riepilogo": {"rilievi": 1, "verificati": 1,
         "critici": 1}, "documenti": {"a": {}}, "percorso_di_revisione": [{"gravita": "alta", "titolo": "Quote al 110%",
-        "certezza": "alta"}]}))
+        "certezza": "alta"}]}), encoding="utf-8")
     out = costruisci([c], tmp_path / "index.html")
-    t = out.read_text()
+    t = out.read_text(encoding="utf-8")
     assert "Gara X" in t and "Quote al 110%" in t and "gare/x/esiti/regia.html" in t
 
 

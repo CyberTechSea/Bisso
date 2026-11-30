@@ -41,7 +41,7 @@ def contatori() -> dict:
     except ImportError:
         pass
     if platform.system() == "Darwin":
-        out = subprocess.run(["netstat", "-ib"], capture_output=True, text=True, timeout=5).stdout.splitlines()
+        out = subprocess.run(["netstat", "-ib"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=5).stdout.splitlines()
         rx = tx = 0
         visti = set()
         intest = out[0].split() if out else []

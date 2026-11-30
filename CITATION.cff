@@ -14,7 +14,7 @@ authors:
     given-names: Francesco Paolo
     orcid: "https://orcid.org/0000-0002-7975-2947"
     affiliation: "Stazione Zoologica Anton Dohrn"
-version: 0.15.0
+version: 0.15.1
 date-released: "2026-11-30"
 license: EUPL-1.2
 repository-code: "https://github.com/CyberTechSea/bisso"

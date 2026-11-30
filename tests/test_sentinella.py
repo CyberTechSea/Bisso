@@ -151,7 +151,7 @@ def test_report_rigioca(tmp_path):
     f = sentinella.salva(es, tmp_path / "out", eventi)
     html = f.read_text(encoding="utf-8")
     assert "sentinella_voce" in html and "const EVENTI=[" in html and "</script></body>" in html
-    assert json.loads((tmp_path / "out" / "esito.json").read_text())["voci"]
+    assert json.loads((tmp_path / "out" / "esito.json").read_text(encoding="utf-8"))["voci"]
 
 
 def test_app_sentinella_offline(tmp_path, monkeypatch):

@@ -21,7 +21,7 @@ def test_crossref_ritrattazione_e_cache(tmp_path, monkeypatch):
     r = f.doi("10.1/abc")
     assert r["esiste"] and r["anno"] == 2020 and r["ritrattato"]
     assert Fonti(cache=tmp_path, offline=True).doi("10.1/abc")["ritrattato"]   # dalla cache, senza rete
-    assert "x@y.it" not in "".join(p.read_text() for p in tmp_path.glob("*.json"))   # credenziali fuori dalla cache
+    assert "x@y.it" not in "".join(p.read_text(encoding="utf-8") for p in tmp_path.glob("*.json"))   # credenziali fuori dalla cache
 
 
 def test_worms(tmp_path, monkeypatch):

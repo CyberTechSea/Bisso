@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bisso"
-version = "0.15.0"
+version = "0.15.1"
 description = "Verifica visiva e verificabile della coerenza di documenti, fascicoli e manoscritti"
 readme = "README.md"
 license = "EUPL-1.2"

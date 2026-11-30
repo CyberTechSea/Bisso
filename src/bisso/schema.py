@@ -149,7 +149,7 @@ def leggi(id: str, path: Path) -> Documento:
     else:
         if path.suffix.lower() == ".pdf":
             import subprocess
-            testo = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True).stdout
+            testo = subprocess.run(["pdftotext", "-enc", "UTF-8", "-layout", str(path), "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
         else:
             testo = path.read_text(encoding="utf-8", errors="replace")
         titoli = titoli_da_testo(testo)

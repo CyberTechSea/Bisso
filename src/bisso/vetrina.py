@@ -28,7 +28,7 @@ def _scheda(cartella: Path, radice: Path) -> dict | None:
     perc = ris.get("percorso_di_revisione", [])
     conf = ris.get("confronti") or {}
     cp = (ris.get("controprova") or {}).get("riepilogo") or {}
-    rel = os.path.relpath(cartella / "esiti", radice)
+    rel = Path(os.path.relpath(cartella / "esiti", radice)).as_posix()   # URL: «/» anche su Windows
     return {
         "categoria": caso.get("categoria", "progetti"), "titolo": caso.get("titolo", cartella.name),
         "nota": caso.get("nota", ""), "riservato": bool(caso.get("riservato")),
@@ -79,7 +79,7 @@ def costruisci(cartelle: list[Path], out: Path, titolo: str = "BISSO — banco d
         n_an = sum(1 for d in docs.values() for x in d.get("anomalie", []) if x["tipo"] != "sezione senza omologo")
         anom = [k for k, d in docs.items() if d.get("anomala")]
         v = (r.get("pca") or {}).get("varianza", [0, 0])
-        rel = os.path.relpath(Path(j).parent / "morfospazio.html", radice)
+        rel = Path(os.path.relpath(Path(j).parent / "morfospazio.html", radice)).as_posix()
         gem = (r.get("filogenesi") or {}).get("gemelli", [])[:3]
         primi = "".join(f'<li>{html.escape(a)} ~ {html.escape(b)} · {s_:.2f}</li>' for a, b, s_, _ in gem)
         sk_carte.append(f'''<article class="card">
@@ -94,7 +94,7 @@ def costruisci(cartelle: list[Path], out: Path, titolo: str = "BISSO — banco d
     for j in schemi or []:
         r = json.loads(Path(j).read_text(encoding="utf-8"))["confronto"]
         n = Counter(x["esito"] for x in r["righe"])
-        rel = os.path.relpath(Path(j).parent / "schema.html", radice)
+        rel = Path(os.path.relpath(Path(j).parent / "schema.html", radice)).as_posix()
         mancano = [x["titolo"] for x in r["righe"] if x["esito"] in ("assente", "parte assente")][:4]
         sc_carte.append(f'''<article class="card">
 <div class="h"><span>SCHEMA</span><span>{html.escape(r["schema"].get("natura") or "")[:60]}</span></div>

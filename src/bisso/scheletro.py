@@ -613,7 +613,7 @@ def carica_cartella(cartella: Path, filtro: str = r"disc|discipl|let|invito|all1
             testi[k] = testo
         elif p.suffix.lower() == ".pdf" and not p.with_suffix(".txt").exists():
             try:
-                r = subprocess.run(["pdftotext", "-layout", str(p), "-"], capture_output=True, text=True)
+                r = subprocess.run(["pdftotext", "-enc", "UTF-8", "-layout", str(p), "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
                 out = r.stdout
             except FileNotFoundError:          # senza poppler: pypdf (impaginazione meno fedele, titoli a volte spezzati)
                 from pypdf import PdfReader

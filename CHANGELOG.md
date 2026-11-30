@@ -1,5 +1,11 @@
 # Registro delle modifiche
 
+## 0.15.1 — 2026-11-30
+- Windows: i collegamenti della vetrina usano «/» anche su Windows (prima `gare\x\esiti\regia.html`); lettura e
+  scrittura dei file e dell'uscita di pdftotext, tesseract e node sempre in UTF-8, indipendente dalla codifica di
+  sistema (cp1252 su Windows).
+- CI: le combinazioni sistema × Python continuano anche se una fallisce; azioni aggiornate (Node.js 24).
+
 ## 0.15.0 — 2026-11-29
 - Sentinella: lettura corretta dell'API ANAC reale (campi annidati in templates → sections; data ISO; tipologia
   dell'avviso nel titolo). «Da guardare» mostra anche le voci pertinenti già viste.

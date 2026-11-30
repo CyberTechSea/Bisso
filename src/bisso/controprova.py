@@ -54,7 +54,7 @@ def _seconda_lettura(p: Path) -> tuple[str, list[str]]:
                 from pypdf import PdfReader
                 return "pypdf", [pg.extract_text() or "" for pg in PdfReader(str(p)).pages]
             except Exception:
-                out = subprocess.run(["pdftotext", "-raw", str(p), "-"], capture_output=True, text=True).stdout
+                out = subprocess.run(["pdftotext", "-enc", "UTF-8", "-raw", str(p), "-"], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
                 return "pdftotext -raw", out.split("\f")
         # pdftotext manca: la prima lettura ha usato pypdf. Serve un'altra strada.
         try:                                           # pdfminer.six: libreria diversa, indipendente

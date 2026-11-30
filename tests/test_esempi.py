@@ -25,7 +25,7 @@ def test_gara(tmp_path):
     assert ris.celle[("R2", "ALFA")]["stato"] == "contraddetto"
     assert ris.percorso[0].critico
     out = ris.salva(tmp_path)
-    assert json.loads(out["risultati"].read_text())["riepilogo"]["respinti"] == ["M1"]
+    assert json.loads(out["risultati"].read_text(encoding="utf-8"))["riepilogo"]["respinti"] == ["M1"]
 
 
 def test_m1_respinta_anche_se_tollerante():
