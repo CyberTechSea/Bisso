@@ -1,0 +1,42 @@
+{
+ "id": "accessibilita-dichiarazione",
+ "nome": "Dichiarazione di accessibilità (AgID)",
+ "descrizione": "Dichiarazione di accessibilità di un sito web o di un'app: modello della decisione di esecuzione (UE) 2018/1523 ripreso nell'allegato 1 alle Linee guida AgID (determinazione 437/2019). Si pubblica o aggiorna entro il 23 settembre tramite form.agid.gov.it. Per l'RTD.",
+ "dominio": "pa",
+ "categoria": "digitale",
+ "ruoli": [
+  "rtd"
+ ],
+ "famiglia": "Accessibilità",
+ "estrazione": "forma",
+ "fonte": "https://www.agid.gov.it/index.php/en/node/103016",
+ "versione": "2018/1523",
+ "sezioni": [
+  {
+   "chiave": "conformita",
+   "titolo": "Stato di conformità",
+   "riconosci": "STATO DI CONFORMITA|CONFORME|PARZIALMENTE CONFORME"
+  },
+  {
+   "chiave": "non_accessibili",
+   "titolo": "Contenuti non accessibili",
+   "riconosci": "CONTENUTI NON ACCESSIBILI|INOSSERVANZA|ONERE SPROPORZIONATO"
+  },
+  {
+   "chiave": "redazione",
+   "titolo": "Redazione della dichiarazione",
+   "riconosci": "REDAZIONE DELLA|METODO|AUTOVALUTAZIONE"
+  },
+  {
+   "chiave": "feedback",
+   "titolo": "Feedback e recapiti",
+   "riconosci": "FEEDBACK|MECCANISMO DI|RECAPITI|SEGNALAZION"
+  },
+  {
+   "chiave": "attuazione",
+   "titolo": "Procedura di attuazione",
+   "riconosci": "PROCEDURA DI ATTUAZIONE|DIFENSORE CIVICO"
+  }
+ ],
+ "nota": "Sezioni del modello europeo; il form AgID aggiunge i dati del sito e dell'amministrazione."
+}

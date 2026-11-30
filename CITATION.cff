@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se usi questo software, citalo come indicato qui sotto."
+title: "BISSO: verifica visiva e verificabile della coerenza documentale"
+abstract: >-
+  BISSO checks the internal and cross-document consistency of administrative files, tenders and scientific
+  manuscripts. A language model (or an analyst, or a deterministic detector) proposes findings; a deterministic
+  verifier accepts a finding only if every quoted passage exists in the source and every claimed absence is
+  confirmed. Every animated element of the visual interface is replayed from a recorded event trace, and the
+  verification can be re-run with different matching algorithms and thresholds. Design choices are validated
+  with a mutation benchmark.
+type: software
+authors:
+  - family-names: Patti
+    given-names: Francesco Paolo
+    orcid: "https://orcid.org/0000-0002-7975-2947"
+    affiliation: "Stazione Zoologica Anton Dohrn"
+version: 0.15.0
+date-released: "2026-11-30"
+license: EUPL-1.2
+repository-code: "https://github.com/CyberTechSea/bisso"
+keywords:
+  - document consistency
+  - verifiable visual analytics
+  - claim-evidence grounding
+  - requirements traceability
+  - mutation testing
+  - statcheck
+  - GRIM

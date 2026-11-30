@@ -1,0 +1,68 @@
+{
+ "id": "piao-2022",
+ "nome": "PIAO DM 132/2022",
+ "descrizione": "Piano integrato di attività e organizzazione: sezioni e sottosezioni del DM 30 giugno 2022, n. 132 (GU n. 209 del 7 settembre 2022), art. 2–6 e allegato. I titoli si riconoscono dalla forma, perché i PIAO non hanno una numerazione comune.",
+ "dominio": "pa",
+ "categoria": "programmazione",
+ "famiglia": "PIAO",
+ "estrazione": "forma",
+ "fonte": "https://www.normattiva.it/eli/stato/DECRETO/2022/06/30/132/ORIGINAL",
+ "versione": "2022",
+ "sezioni": [
+  {
+   "chiave": "anagrafica",
+   "titolo": "Scheda anagrafica dell'amministrazione",
+   "riconosci": "ANAGRAFIC"
+  },
+  {
+   "chiave": "valore_pubblico",
+   "titolo": "Valore pubblico",
+   "riconosci": "VALORE PUBBLICO"
+  },
+  {
+   "chiave": "performance",
+   "titolo": "Performance",
+   "riconosci": "\\bPERFORMANCE\\b"
+  },
+  {
+   "chiave": "rischi",
+   "titolo": "Rischi corruttivi e trasparenza",
+   "riconosci": "RISCHI CORRUTTIVI|ANTICORRUZIONE|PREVENZIONE DELLA CORRUZIONE"
+  },
+  {
+   "chiave": "trasparenza",
+   "titolo": "Trasparenza",
+   "riconosci": "(?<!CORRUTTIVI E )(?<!CORRUZIONE E )(?<!CORRUZIONE, )\\bTRASPARENZA\\b"
+  },
+  {
+   "chiave": "organizzazione",
+   "titolo": "Struttura organizzativa",
+   "riconosci": "STRUTTURA ORGANIZZATIVA|ORGANIZZAZIONE E CAPITALE UMANO|MODELLO ORGANIZZATIVO"
+  },
+  {
+   "chiave": "lavoro_agile",
+   "titolo": "Organizzazione del lavoro agile",
+   "riconosci": "LAVORO AGILE|SMART WORKING|\\bPOLA\\b"
+  },
+  {
+   "chiave": "fabbisogni",
+   "titolo": "Piano triennale dei fabbisogni di personale",
+   "riconosci": "FABBISOGN"
+  },
+  {
+   "chiave": "formazione",
+   "titolo": "Formazione del personale",
+   "riconosci": "\\bFORMAZIONE (DEL|E|DEI) |PIANO (TRIENNALE )?(DELLA |DI )?FORMAZIONE|\\bFORMAZIONE\\s*$"
+  },
+  {
+   "chiave": "parita",
+   "titolo": "Parità di genere e azioni positive",
+   "riconosci": "PARIT|AZIONI POSITIVE|GENDER"
+  },
+  {
+   "chiave": "monitoraggio",
+   "titolo": "Monitoraggio",
+   "riconosci": "SEZIONE\\s*4\\W+MONITORAGGIO|^[\\d.\\s\\W]*MONITORAGGIO\\s*$"
+  }
+ ]
+}

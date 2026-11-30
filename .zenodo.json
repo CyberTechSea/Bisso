@@ -1,0 +1,37 @@
+{
+  "title": "BISSO: verifica visiva e verificabile della coerenza documentale",
+  "upload_type": "software",
+  "description": "<p>BISSO checks the internal and cross-document consistency of administrative files, tenders and scientific manuscripts. Findings proposed by a language model, an analyst or deterministic detectors are accepted only if every quoted passage exists in the source and every claimed absence is confirmed. The visual interface replays a recorded event trace and can re-run the verification with different matching algorithms, thresholds and anchoring constraints. Design choices are validated with a mutation benchmark.</p><p>Domain detectors cover Italian public administration rules (public procurement requirements under art. 100 d.lgs. 36/2023 and ANAC opinions, NIS2/ACN, AgID, CAD, accessibility, AI). The <em>sentinella</em> module monitors public sources (ANAC legal notices, Gazzetta Ufficiale, CSIRT Italia, CERT-AgID, CISA KEV) with declared filters and per-host politeness rules, and flags when BISSO's own legal catalogue may be outdated.</p>",
+  "creators": [
+    {
+      "name": "Patti, Francesco Paolo",
+      "affiliation": "Stazione Zoologica Anton Dohrn",
+      "orcid": "0000-0002-7975-2947"
+    }
+  ],
+  "license": "EUPL-1.2",
+  "keywords": [
+    "document consistency",
+    "verifiable visual analytics",
+    "claim-evidence grounding",
+    "requirements traceability",
+    "mutation testing",
+    "statcheck",
+    "GRIM",
+    "public procurement",
+    "peer review",
+    "NIS2",
+    "Italian public administration",
+    "threat intelligence",
+    "OSINT monitoring"
+  ],
+  "language": "ita",
+  "version": "0.15.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/CyberTechSea/bisso",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

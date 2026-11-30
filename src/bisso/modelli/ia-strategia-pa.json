@@ -1,0 +1,98 @@
+{
+ "id": "ia-strategia-pa",
+ "nome": "IA nella PA – strategia e modello organizzativo (AgID)",
+ "descrizione": "Strategia IA dell'ente e modello organizzativo secondo le Linee guida AgID per l'adozione di IA nella PA (determinazione n. 169 del 9 novembre 2026, cap. 4, ciclo PDCA in tredici fasi), con classificazione AI Act (cap. 5), trasparenza (cap. 7) e dati (cap. 9). Per il referente IA e l'RTD.",
+ "dominio": "pa",
+ "categoria": "digitale",
+ "ruoli": [
+  "ia",
+  "rtd"
+ ],
+ "famiglia": "IA PA",
+ "estrazione": "forma",
+ "fonte": "https://www.agid.gov.it/en/node/471",
+ "versione": "169/2026",
+ "sezioni": [
+  {
+   "chiave": "strategia",
+   "titolo": "Strategia",
+   "riconosci": "\\bSTRATEGIA\\b"
+  },
+  {
+   "chiave": "contesto",
+   "titolo": "Analisi del contesto",
+   "riconosci": "ANALISI DEL CONTESTO|\\bCONTESTO\\b"
+  },
+  {
+   "chiave": "obiettivi",
+   "titolo": "Obiettivi e ambiti prioritari",
+   "riconosci": "OBIETTIVI|AMBITI PRIORITARI"
+  },
+  {
+   "chiave": "norme_tecniche",
+   "titolo": "Norme tecniche",
+   "riconosci": "NORME TECNICHE|ISO/IEC|\\bSTANDARD\\b"
+  },
+  {
+   "chiave": "casi_uso",
+   "titolo": "Casi d'uso",
+   "riconosci": "CASI D'USO|CASO D'USO|USE CASE"
+  },
+  {
+   "chiave": "governance",
+   "titolo": "Governance",
+   "riconosci": "GOVERNANCE|RUOLI E RESPONSABILITA"
+  },
+  {
+   "chiave": "rischio",
+   "titolo": "Gestione del rischio",
+   "riconosci": "GESTIONE DEL RISCHIO|\\bRISCHI\\b"
+  },
+  {
+   "chiave": "impatto",
+   "titolo": "Valutazione d'impatto",
+   "riconosci": "VALUTAZIONE D'IMPATTO|\\bFRIA\\b|\\bDPIA\\b|DIRITTI FONDAMENTALI"
+  },
+  {
+   "chiave": "piano_operativo",
+   "titolo": "Piano operativo",
+   "riconosci": "PIANO OPERATIVO|CRONOPROGRAMMA"
+  },
+  {
+   "chiave": "risorse",
+   "titolo": "Risorse, competenze e comunicazione",
+   "riconosci": "RISORSE|COMPETENZE|COMUNICAZIONE|FORMAZIONE"
+  },
+  {
+   "chiave": "implementazione",
+   "titolo": "Implementazione",
+   "riconosci": "IMPLEMENTAZIONE|ATTUAZIONE"
+  },
+  {
+   "chiave": "monitoraggio",
+   "titolo": "Monitoraggio e valutazione",
+   "riconosci": "MONITORAGGIO|\\bKPI\\b|INDICATORI"
+  },
+  {
+   "chiave": "miglioramento",
+   "titolo": "Miglioramento continuo",
+   "riconosci": "MIGLIORAMENTO"
+  },
+  {
+   "chiave": "classificazione",
+   "titolo": "Classificazione AI Act e ruolo dell'ente",
+   "riconosci": "CLASSIFICAZIONE|AI ACT|2024/1689|DEPLOYER|FORNITORE|SORVEGLIANZA UMANA"
+  },
+  {
+   "chiave": "trasparenza",
+   "titolo": "Trasparenza e informativa",
+   "riconosci": "TRASPARENZA|INFORMATIVA"
+  },
+  {
+   "chiave": "dati",
+   "titolo": "Gestione e qualità dei dati",
+   "riconosci": "QUALITA DEI DATI|GESTIONE DEI DATI|DATA GOVERNANCE"
+  }
+ ],
+ "nota": "Struttura del cap. 4 ripresa dalla sintesi pubblicata da Agenda Digitale (https://www.agendadigitale.eu/?p=290191); da riscontrare sul testo AgID. Le sezioni 4.1-4.13 sono le fasi; le ultime tre vengono dai capitoli 5, 7 e 9."
+}

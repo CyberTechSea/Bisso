@@ -1,0 +1,2 @@
+Risposte SINTETICHE generate da strumenti/genera_fixture_manoscritto.py per la demo offline.
+Non provengono da Crossref. I DOI usano il prefisso di prova 10.5555.

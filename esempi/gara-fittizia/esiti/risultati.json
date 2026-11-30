@@ -1,0 +1,660 @@
+{
+ "bisso": "0.15.0",
+ "caso": "Gara fittizia: backup gestito e connettività (ERE)",
+ "livello": "normalizzato",
+ "soglia": null,
+ "ancore_numeriche": true,
+ "riepilogo": {
+  "rilievi": 10,
+  "verificati": 9,
+  "critici": 6,
+  "critici_altri_documenti": 0,
+  "osservazioni": 0,
+  "fonti": {},
+  "respinti": [
+   "M1"
+  ],
+  "conti_che_non_tornano": [
+   "S-ALFA"
+  ]
+ },
+ "ruoli": {
+  "CAP": "riferimento",
+  "ALFA": "offerta",
+  "BETA": "offerta"
+ },
+ "documenti": {
+  "CAP": {
+   "titolo": "Capitolato tecnico dell'Ente",
+   "file": "capitolato.md",
+   "sha256": "b07474ede9786d90485611e2f7bc328730d70df302182760fb288eb0bc5f661b"
+  },
+  "ALFA": {
+   "titolo": "Offerta Alfa Servizi",
+   "file": "offerta_alfa.md",
+   "sha256": "0374b8df668cb5c2b7704e12214b36124a7b19358c871ed505ff1a216df85b7e"
+  },
+  "BETA": {
+   "titolo": "Offerta Beta Cloud",
+   "file": "offerta_beta.md",
+   "sha256": "2ecfef664dca84b730a3a1e2e21338ed2814703a06b595fa8ab1a87f40d7c238"
+  }
+ },
+ "percorso_di_revisione": [
+  {
+   "id": "CO-S-ALFA",
+   "tipo": "numerica",
+   "gravita": "alta",
+   "titolo": "Alfa: totale dell'offerta economica: la somma non torna",
+   "spiegazione": "Somma delle voci 148,200.00, totale dichiarato 146,200.00.",
+   "citazioni": [
+    {
+     "doc": "ALFA",
+     "testo": "Canone backup gestito: 96.000,00 €",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 1002,
+     "contesto": "…orni. ## 6. durata durata del contratto: 36 mesi. ## 7. offerta economica (iva esclusa) - canone backup gestito: 96.000,00 € - connettività di sede: 39.600,00 € - attivazione e migrazione: 12.600,00 € - totale offe…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    },
+    {
+     "doc": "ALFA",
+     "testo": "Connettività di sede: 39.600,00 €",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 1039,
+     "contesto": "…to: 36 mesi. ## 7. offerta economica (iva esclusa) - canone backup gestito: 96.000,00 € - connettività di sede: 39.600,00 € - attivazione e migrazione: 12.600,00 € - totale offerta: 146.200,00 € allegato 1 - schem…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    },
+    {
+     "doc": "ALFA",
+     "testo": "Attivazione e migrazione: 12.600,00 €",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 1075,
+     "contesto": "… (iva esclusa) - canone backup gestito: 96.000,00 € - connettività di sede: 39.600,00 € - attivazione e migrazione: 12.600,00 € - totale offerta: 146.200,00 € allegato 1 - schema di offerta economica: compilato second…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    },
+    {
+     "doc": "ALFA",
+     "testo": "Totale offerta: 146.200,00 €",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 1115,
+     "contesto": "…96.000,00 € - connettività di sede: 39.600,00 € - attivazione e migrazione: 12.600,00 € - totale offerta: 146.200,00 € allegato 1 - schema di offerta economica: compilato secondo il modello dell'ente.",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    }
+   ],
+   "assenze": [],
+   "origine": "rilevatore:conti",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": true
+  },
+  {
+   "id": "A1",
+   "tipo": "contraddizione",
+   "gravita": "alta",
+   "titolo": "Alfa promette il ripristino in 4 ore e, poco dopo, in 8 ore lavorative",
+   "spiegazione": "La sezione 3 garantisce il ripristino entro 4 ore in qualunque giorno; i livelli di servizio dicono 8 ore lavorative. Fa fede quale?",
+   "citazioni": [
+    {
+     "doc": "ALFA",
+     "testo": "Il ripristino dei dati avviene entro 4 ore dalla segnalazione",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 357,
+     "contesto": "… backup giornaliero con conservazione di 30 giorni su due siti distinti. ## 3. ripristino il ripristino dei dati avviene entro 4 ore dalla segnalazione, in qualunque giorno dell'anno. ## 4. livelli di servizio tempo di ripristino: 8 ore lavo…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    },
+    {
+     "doc": "ALFA",
+     "testo": "Tempo di ripristino: 8 ore lavorative dalla segnalazione",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 477,
+     "contesto": "… entro 4 ore dalla segnalazione, in qualunque giorno dell'anno. ## 4. livelli di servizio tempo di ripristino: 8 ore lavorative dalla segnalazione. le condizioni di assistenza sono descritte nell'allegato 3. gli indirizzi ip pubblici de…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    },
+    {
+     "doc": "CAP",
+     "testo": "Ripristino dei dati entro 4 ore dalla segnalazione",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 447,
+     "contesto": "…ta. ## 2. requisiti minimi - r1. backup giornaliero con conservazione di 30 giorni. - r2. ripristino dei dati entro 4 ore dalla segnalazione. - r3. notifica degli incidenti di sicurezza all'ente entro 24 ore dalla rilevazione, com…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    }
+   ],
+   "assenze": [],
+   "origine": "analista",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [
+    "R2"
+   ],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": true
+  },
+  {
+   "id": "RQ-R1-BETA",
+   "tipo": "copertura",
+   "gravita": "alta",
+   "titolo": "BETA: requisito «Backup giornaliero, conservazione 30 giorni» non trovato",
+   "spiegazione": "Nessuna delle formulazioni attese compare in BETA: «backup giornaliero con conservazione di 30 giorni». «Non trovato» non vuol dire «assente»: va letto.",
+   "citazioni": [],
+   "assenze": [
+    {
+     "doc": "BETA",
+     "termine": "backup giornaliero con conservazione di 30 giorni",
+     "confermata": true
+    }
+   ],
+   "origine": "rilevatore:tracciabilita",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [
+    "R1"
+   ],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": true
+  },
+  {
+   "id": "RQ-R3-ALFA",
+   "tipo": "copertura",
+   "gravita": "alta",
+   "titolo": "ALFA: requisito «Notifica incidenti entro 24 ore (NIS2)» non trovato",
+   "spiegazione": "Nessuna delle formulazioni attese compare in ALFA: «notifica gli incidenti di sicurezza all'Ente entro 24 ore»; «notifica degli incidenti di sicurezza». «Non trovato» non vuol dire «assente»: va letto.",
+   "citazioni": [],
+   "assenze": [
+    {
+     "doc": "ALFA",
+     "termine": "notifica gli incidenti di sicurezza all'Ente entro 24 ore",
+     "confermata": true
+    },
+    {
+     "doc": "ALFA",
+     "termine": "notifica degli incidenti di sicurezza",
+     "confermata": true
+    }
+   ],
+   "origine": "rilevatore:tracciabilita",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [
+    "R3"
+   ],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": true
+  },
+  {
+   "id": "RQ-R4-BETA",
+   "tipo": "copertura",
+   "gravita": "alta",
+   "titolo": "BETA: requisito «Responsabile del trattamento (art. 28 GDPR)» non trovato",
+   "spiegazione": "Nessuna delle formulazioni attese compare in BETA: «responsabile del trattamento ai sensi dell'art. 28 GDPR». «Non trovato» non vuol dire «assente»: va letto.",
+   "citazioni": [],
+   "assenze": [
+    {
+     "doc": "BETA",
+     "termine": "responsabile del trattamento ai sensi dell'art. 28 GDPR",
+     "confermata": true
+    }
+   ],
+   "origine": "rilevatore:tracciabilita",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [
+    "R4"
+   ],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": true
+  },
+  {
+   "id": "RQ-R5-BETA",
+   "tipo": "copertura",
+   "gravita": "alta",
+   "titolo": "BETA: requisito «Durata 36 mesi» non trovato",
+   "spiegazione": "Nessuna delle formulazioni attese compare in BETA: «Durata del contratto: 36 mesi»; «durata di 36 mesi». «Non trovato» non vuol dire «assente»: va letto.",
+   "citazioni": [],
+   "assenze": [
+    {
+     "doc": "BETA",
+     "termine": "Durata del contratto: 36 mesi",
+     "confermata": true
+    },
+    {
+     "doc": "BETA",
+     "termine": "durata di 36 mesi",
+     "confermata": true
+    }
+   ],
+   "origine": "rilevatore:tracciabilita",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [
+    "R5"
+   ],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": true
+  },
+  {
+   "id": "A2",
+   "tipo": "clausola",
+   "gravita": "media",
+   "titolo": "Beta limita le penali al 2% del canone annuo",
+   "spiegazione": "Un tetto così basso rende le penali poco dissuasive rispetto al requisito di ripristino.",
+   "citazioni": [
+    {
+     "doc": "BETA",
+     "testo": "non possono superare complessivamente il 2% del canone annuo",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 401,
+     "contesto": "…i sicurezza all'ente entro 24 ore dalla rilevazione. le penali per ritardo nel ripristino non possono superare complessivamente il 2% del canone annuo. ## contratto il contratto ha una durata di 24 mesi, rinnovabile. alla cessazione è garan…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    }
+   ],
+   "assenze": [],
+   "origine": "analista",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": false
+  },
+  {
+   "id": "A3",
+   "tipo": "implicita",
+   "gravita": "media",
+   "titolo": "Alfa: gli indirizzi IP pubblici restano del fornitore",
+   "spiegazione": "Cambiando fornitore la sede perde gli indirizzi: servizi esposti e regole firewall vanno rifatti. Il costo non è nell'offerta.",
+   "citazioni": [
+    {
+     "doc": "ALFA",
+     "testo": "Gli indirizzi IP pubblici della sede restano di proprietà di Alfa Servizi",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 595,
+     "contesto": "…avorative dalla segnalazione. le condizioni di assistenza sono descritte nell'allegato 3. gli indirizzi ip pubblici della sede restano di proprietà di alfa servizi e vanno restituiti alla cessazione del contratto. ## 5. protezione dei dati alfa servizi …",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    }
+   ],
+   "assenze": [],
+   "origine": "analista",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": false
+  },
+  {
+   "id": "RV1",
+   "tipo": "rinvio",
+   "gravita": "bassa",
+   "titolo": "ALFA: Allegato 3 citato ma non caricato nel fascicolo",
+   "spiegazione": "Il testo rinvia all'Allegato 3, che non è tra i documenti caricati: può essere un documento esterno (piattaforma, modulistica) o un allegato mancante.",
+   "citazioni": [
+    {
+     "doc": "ALFA",
+     "testo": "condizioni di assistenza sono descritte nell'Allegato 3.",
+     "trovata": true,
+     "pagina": 1,
+     "offset": 538,
+     "contesto": "…o. ## 4. livelli di servizio tempo di ripristino: 8 ore lavorative dalla segnalazione. le condizioni di assistenza sono descritte nell'allegato 3. gli indirizzi ip pubblici della sede restano di proprietà di alfa servizi e vanno restitu…",
+     "quasi": "",
+     "punteggio": 1.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    }
+   ],
+   "assenze": [],
+   "origine": "rilevatore:rinvii",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [],
+   "certezza": "da verificare",
+   "esterne": [],
+   "principale": true,
+   "verificato": true,
+   "critico": false
+  },
+  {
+   "id": "M1",
+   "tipo": "contraddizione",
+   "gravita": "alta",
+   "titolo": "Beta garantisce il ripristino in 2 ore (proposta di esempio volutamente errata)",
+   "spiegazione": "Esempio di proposta inventata: la citazione non esiste nel testo e il verificatore deve respingerla.",
+   "citazioni": [
+    {
+     "doc": "BETA",
+     "testo": "Il ripristino dei dati avviene entro 2 ore dalla segnalazione",
+     "trovata": false,
+     "pagina": null,
+     "offset": null,
+     "contesto": "",
+     "quasi": "ato. il ripristino dei dati avviene entro 4 ore dalla segnala",
+     "punteggio": 0.0,
+     "algoritmo": "normalizzato",
+     "ancora_numerica": true
+    }
+   ],
+   "assenze": [],
+   "origine": "modello",
+   "fonte": "documenti",
+   "nota_esterna": "",
+   "obbligatorio": true,
+   "requisiti": [],
+   "certezza": "alta",
+   "esterne": [],
+   "principale": true,
+   "verificato": false,
+   "critico": false
+  }
+ ],
+ "conti": [
+  {
+   "id": "S-ALFA",
+   "titolo": "Alfa: totale dell'offerta economica",
+   "calcolato": 148200.0,
+   "dichiarato": 146200.0,
+   "esito": "non torna: scarto +2,000.00"
+  },
+  {
+   "id": "S-BETA",
+   "titolo": "Beta: totale dell'offerta economica",
+   "calcolato": 125000.0,
+   "dichiarato": 125000.0,
+   "esito": "torna"
+  }
+ ],
+ "tracciabilita": [
+  {
+   "requisito": "R1",
+   "documento": "ALFA",
+   "stato": "coperto"
+  },
+  {
+   "requisito": "R1",
+   "documento": "BETA",
+   "stato": "non trovato"
+  },
+  {
+   "requisito": "R2",
+   "documento": "ALFA",
+   "stato": "contraddetto"
+  },
+  {
+   "requisito": "R2",
+   "documento": "BETA",
+   "stato": "coperto"
+  },
+  {
+   "requisito": "R3",
+   "documento": "ALFA",
+   "stato": "non trovato"
+  },
+  {
+   "requisito": "R3",
+   "documento": "BETA",
+   "stato": "coperto"
+  },
+  {
+   "requisito": "R4",
+   "documento": "ALFA",
+   "stato": "coperto"
+  },
+  {
+   "requisito": "R4",
+   "documento": "BETA",
+   "stato": "non trovato"
+  },
+  {
+   "requisito": "R5",
+   "documento": "ALFA",
+   "stato": "coperto"
+  },
+  {
+   "requisito": "R5",
+   "documento": "BETA",
+   "stato": "non trovato"
+  },
+  {
+   "requisito": "R6",
+   "documento": "ALFA",
+   "stato": "coperto"
+  },
+  {
+   "requisito": "R6",
+   "documento": "BETA",
+   "stato": "coperto"
+  }
+ ],
+ "fonti_esterne": [],
+ "medie": [],
+ "errata": [],
+ "versioni": [],
+ "pagine_ocr": {},
+ "confronti": {},
+ "controprova": {
+  "riepilogo": {
+   "citazioni": 10,
+   "confermate": 10,
+   "con_tolleranza": 0,
+   "non_ritrovate": 0,
+   "non_ricontrollabili": 0,
+   "assenze": 6,
+   "assenze_confermate": 6,
+   "file_cambiati": [],
+   "rilievi_fragili": []
+  },
+  "per_rilievo": {
+   "A1": "robusta",
+   "A2": "robusta",
+   "A3": "robusta",
+   "RV1": "robusta",
+   "CO-S-ALFA": "robusta",
+   "RQ-R1-BETA": "robusta",
+   "RQ-R3-ALFA": "robusta",
+   "RQ-R4-BETA": "robusta",
+   "RQ-R5-BETA": "robusta"
+  },
+  "estrattori": {
+   "CAP": "rilettura del testo",
+   "ALFA": "rilettura del testo",
+   "BETA": "rilettura del testo"
+  },
+  "prove": [
+   {
+    "rilievo": "A1",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Il ripristino dei dati avviene entro 4 ore dalla segnalazione",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "A1",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Tempo di ripristino: 8 ore lavorative dalla segnalazione",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "A1",
+    "genere": "citazione",
+    "doc": "CAP",
+    "testo": "Ripristino dei dati entro 4 ore dalla segnalazione",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "A2",
+    "genere": "citazione",
+    "doc": "BETA",
+    "testo": "non possono superare complessivamente il 2% del canone annuo",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "A3",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Gli indirizzi IP pubblici della sede restano di proprietà di Alfa Servizi",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "RV1",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "condizioni di assistenza sono descritte nell'Allegato 3.",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "CO-S-ALFA",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Canone backup gestito: 96.000,00 €",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "CO-S-ALFA",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Connettività di sede: 39.600,00 €",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "CO-S-ALFA",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Attivazione e migrazione: 12.600,00 €",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "CO-S-ALFA",
+    "genere": "citazione",
+    "doc": "ALFA",
+    "testo": "Totale offerta: 146.200,00 €",
+    "esito": "confermata",
+    "punteggio": 1.0
+   },
+   {
+    "rilievo": "RQ-R1-BETA",
+    "genere": "assenza",
+    "doc": "BETA",
+    "testo": "backup giornaliero con conservazione di 30 giorni",
+    "esito": "confermata",
+    "punteggio": null
+   },
+   {
+    "rilievo": "RQ-R3-ALFA",
+    "genere": "assenza",
+    "doc": "ALFA",
+    "testo": "notifica gli incidenti di sicurezza all'Ente entro 24 ore",
+    "esito": "confermata",
+    "punteggio": null
+   },
+   {
+    "rilievo": "RQ-R3-ALFA",
+    "genere": "assenza",
+    "doc": "ALFA",
+    "testo": "notifica degli incidenti di sicurezza",
+    "esito": "confermata",
+    "punteggio": null
+   },
+   {
+    "rilievo": "RQ-R4-BETA",
+    "genere": "assenza",
+    "doc": "BETA",
+    "testo": "responsabile del trattamento ai sensi dell'art. 28 GDPR",
+    "esito": "confermata",
+    "punteggio": null
+   },
+   {
+    "rilievo": "RQ-R5-BETA",
+    "genere": "assenza",
+    "doc": "BETA",
+    "testo": "Durata del contratto: 36 mesi",
+    "esito": "confermata",
+    "punteggio": null
+   },
+   {
+    "rilievo": "RQ-R5-BETA",
+    "genere": "assenza",
+    "doc": "BETA",
+    "testo": "durata di 36 mesi",
+    "esito": "confermata",
+    "punteggio": null
+   }
+  ]
+ }
+}

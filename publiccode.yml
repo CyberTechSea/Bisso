@@ -1,0 +1,51 @@
+# Metadati per il catalogo del riuso di Developers Italia (https://developers.italia.it).
+# Da completare con il codice IPA dell'ente prima della pubblicazione come software della PA.
+publiccodeYmlVersion: "0.4"
+name: BISSO
+url: "https://github.com/CyberTechSea/bisso"
+softwareVersion: "0.15.0"
+releaseDate: "2026-11-28"
+platforms:
+  - linux
+  - windows
+  - mac
+categories:
+  - document-management
+  - compliance-management
+  - procurement
+  - data-visualization
+developmentStatus: beta
+softwareType: "standalone/desktop"
+description:
+  it:
+    shortDescription: "Verifica visiva e verificabile della coerenza di fascicoli, offerte e manoscritti."
+    longDescription: >
+      BISSO controlla la coerenza interna e tra documenti di fascicoli amministrativi, offerte di gara e
+      manoscritti scientifici. Un modello linguistico, un analista o rilevatori deterministici propongono
+      rilievi; un verificatore deterministico li accetta solo se ogni citazione esiste nel testo e ogni
+      assenza dichiarata è confermata. Produce un percorso di revisione che mette in testa i vincoli critici,
+      una matrice di tracciabilità requisiti per documenti, un report stampabile e una regia animata che
+      riproduce gli eventi reali dell'analisi e permette di rielaborarla con altri algoritmi e soglie.
+      Funziona in locale: verso le fonti aperte escono solo identificativi.
+    features:
+      - Verifica delle citazioni con quattro livelli di rigore e ancore su numeri e negazioni
+      - Matrice di tracciabilità dei requisiti di gara
+      - Controllo di p-value, test GRIM e bibliografia ritrattata
+      - Regia animata riproducibile e funzione Rielabora
+      - Banco di prova a mutazioni per misurare falsi allarmi e mancati rilevamenti
+legal:
+  license: EUPL-1.2
+  # repoOwner: "Stazione Zoologica Anton Dohrn"   # da confermare
+maintenance:
+  type: "internal"
+  contacts:
+    - name: "Francesco Paolo Patti"
+      email: "francesco.patti@szn.it"
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - it
+# it:
+#   countryExtensionVersion: "0.2"
+#   riuso:
+#     codiceIPA: "<codice IPA dell'ente>"

@@ -1,0 +1,56 @@
+{
+ "titolo": "Gara fittizia: backup gestito e connettività (ERE)",
+ "modalita": "multiplo",
+ "documenti": {
+  "CAP": {"titolo": "Capitolato tecnico dell'Ente", "file": "capitolato.md", "ruolo": "riferimento"},
+  "ALFA": {"titolo": "Offerta Alfa Servizi", "file": "offerta_alfa.md", "ruolo": "offerta"},
+  "BETA": {"titolo": "Offerta Beta Cloud", "file": "offerta_beta.md", "ruolo": "offerta"}
+ },
+ "rilevatori": ["rinvii", "importi"],
+ "requisiti": [
+  {"id": "R1", "titolo": "Backup giornaliero, conservazione 30 giorni", "documenti": ["ALFA", "BETA"],
+   "cerca": ["backup giornaliero con conservazione di 30 giorni"]},
+  {"id": "R2", "titolo": "Ripristino entro 4 ore", "documenti": ["ALFA", "BETA"],
+   "cerca": ["ripristino dei dati avviene entro 4 ore dalla segnalazione"]},
+  {"id": "R3", "titolo": "Notifica incidenti entro 24 ore (NIS2)", "documenti": ["ALFA", "BETA"],
+   "cerca": ["notifica gli incidenti di sicurezza all'Ente entro 24 ore", "notifica degli incidenti di sicurezza"]},
+  {"id": "R4", "titolo": "Responsabile del trattamento (art. 28 GDPR)", "documenti": ["ALFA", "BETA"],
+   "cerca": ["responsabile del trattamento ai sensi dell'art. 28 GDPR"]},
+  {"id": "R5", "titolo": "Durata 36 mesi", "documenti": ["ALFA", "BETA"],
+   "cerca": ["Durata del contratto: 36 mesi", "durata di 36 mesi"]},
+  {"id": "R6", "titolo": "Restituzione dei dati in formato aperto", "documenti": ["ALFA", "BETA"],
+   "cerca": ["dati sono restituiti in formato aperto", "restituzione dei dati in formato aperto"]}
+ ],
+ "conti": [
+  {"id": "S-ALFA", "titolo": "Alfa: totale dell'offerta economica",
+   "voci": [{"etichetta": "Canone backup", "valore": 96000, "doc": "ALFA", "testo": "Canone backup gestito: 96.000,00 €"},
+            {"etichetta": "Connettività", "valore": 39600, "doc": "ALFA", "testo": "Connettività di sede: 39.600,00 €"},
+            {"etichetta": "Attivazione", "valore": 12600, "doc": "ALFA", "testo": "Attivazione e migrazione: 12.600,00 €"}],
+   "dichiarato": {"etichetta": "Totale", "valore": 146200, "doc": "ALFA", "testo": "Totale offerta: 146.200,00 €"}},
+  {"id": "S-BETA", "titolo": "Beta: totale dell'offerta economica",
+   "voci": [{"etichetta": "Canone backup", "valore": 84000, "doc": "BETA", "testo": "Canone backup gestito: 84.000,00 €"},
+            {"etichetta": "Connettività", "valore": 31200, "doc": "BETA", "testo": "Connettività di sede: 31.200,00 €"},
+            {"etichetta": "Attivazione", "valore": 9800, "doc": "BETA", "testo": "Attivazione e migrazione: 9.800,00 €"}],
+   "dichiarato": {"etichetta": "Totale", "valore": 125000, "doc": "BETA", "testo": "Totale offerta: 125.000,00 €"}}
+ ],
+ "rilievi": [
+  {"id": "A1", "tipo": "contraddizione", "gravita": "alta", "requisiti": ["R2"],
+   "titolo": "Alfa promette il ripristino in 4 ore e, poco dopo, in 8 ore lavorative",
+   "spiegazione": "La sezione 3 garantisce il ripristino entro 4 ore in qualunque giorno; i livelli di servizio dicono 8 ore lavorative. Fa fede quale?",
+   "citazioni": [{"doc": "ALFA", "testo": "Il ripristino dei dati avviene entro 4 ore dalla segnalazione"},
+                 {"doc": "ALFA", "testo": "Tempo di ripristino: 8 ore lavorative dalla segnalazione"},
+                 {"doc": "CAP", "testo": "Ripristino dei dati entro 4 ore dalla segnalazione"}]},
+  {"id": "A2", "tipo": "clausola", "gravita": "media",
+   "titolo": "Beta limita le penali al 2% del canone annuo",
+   "spiegazione": "Un tetto così basso rende le penali poco dissuasive rispetto al requisito di ripristino.",
+   "citazioni": [{"doc": "BETA", "testo": "non possono superare complessivamente il 2% del canone annuo"}]},
+  {"id": "A3", "tipo": "implicita", "gravita": "media",
+   "titolo": "Alfa: gli indirizzi IP pubblici restano del fornitore",
+   "spiegazione": "Cambiando fornitore la sede perde gli indirizzi: servizi esposti e regole firewall vanno rifatti. Il costo non è nell'offerta.",
+   "citazioni": [{"doc": "ALFA", "testo": "Gli indirizzi IP pubblici della sede restano di proprietà di Alfa Servizi"}]},
+  {"id": "M1", "tipo": "contraddizione", "gravita": "alta", "origine": "modello",
+   "titolo": "Beta garantisce il ripristino in 2 ore (proposta di esempio volutamente errata)",
+   "spiegazione": "Esempio di proposta inventata: la citazione non esiste nel testo e il verificatore deve respingerla.",
+   "citazioni": [{"doc": "BETA", "testo": "Il ripristino dei dati avviene entro 2 ore dalla segnalazione"}]}
+ ]
+}

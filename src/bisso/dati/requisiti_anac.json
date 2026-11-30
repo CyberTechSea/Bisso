@@ -1,0 +1,52 @@
+{
+ "_nota": "Regole del rilevatore «requisiti». Norma: art. 100 d.lgs. 36/2023 come modificato dal d.lgs. 31 dicembre 2024, n. 209 (art. 32), in vigore dal 31/12/2024. Posizioni ANAC dai provvedimenti citati; dove i TAR leggono diversamente la tassatività (art. 100, c. 12) il rilievo lo dice.",
+ "correttivo_in_vigore": "2024-12-31",
+ "fonti": {
+  "art100": "https://www.codiceappalti.it/DLGS_36_2023/Articolo_100__Requisiti_di_ordine_speciale_/12719",
+  "correttivo": "https://www.oice.it/file/a51a1132781406e5e149f2c5bce9ef40/10550669/",
+  "anac_284_2025": "https://www.anticorruzione.it/documents/91439/279767323/Delibera+n.+284+del+23+luglio+2025.pdf/d51494f6-5800-6783-2157-1361af8fb1b1?t=1753432732233",
+  "anac_408_2025": "https://www.anticorruzione.it/documents/91439/279767323/Delibera+n.+408+del+22+ottobre+2025.pdf/c16e1026-133a-6984-4c3a-b9bb4e8d2f0d?t=1761302533563",
+  "anac_345_2025": "https://biblus.acca.it/notizie/requisiti-di-capacita-tecnica-tassativi-e-discrezionalita-della-pa-interviene-anac/",
+  "anac_593_2024": "https://www.anticorruzione.it/-/parere-di-precontenzioso-n.-593-del-16-dicembre-2024",
+  "contrasto_tar": "https://aiferr.it/anac-e-tar-divisi-su-tassativita-delle-cause-di-esclusione-e-discrezionalita-delle-pa/"
+ },
+ "regole": {
+  "R1": {
+   "titolo": "servizi analoghi richiesti su meno di dieci anni",
+   "gravita": "alta",
+   "norma": "L'art. 100, c. 11, d.lgs. 36/2023 (testo dal 31/12/2024) consente di chiedere contratti analoghi eseguiti negli ultimi dieci anni.",
+   "anac": "delibera 408/2025 (esperienza limitata all'ultimo triennio: grave violazione, invito ad annullare)."
+  },
+  "R2": {
+   "titolo": "fatturato globale su una finestra diversa dai migliori tre degli ultimi cinque anni",
+   "gravita": "alta",
+   "norma": "L'art. 100, c. 11 (testo dal 31/12/2024) prevede un fatturato globale non superiore al doppio del valore stimato, maturato nei migliori tre anni degli ultimi cinque.",
+   "anac": "delibere 284/2025 e 408/2025."
+  },
+  "R3": {
+   "titolo": "fatturato specifico chiesto su un triennio",
+   "gravita": "alta",
+   "norma": "Per l'art. 100, c. 11 il fatturato specifico è un requisito di capacità tecnico-professionale: la finestra è quella dei dieci anni.",
+   "anac": "delibera 284/2025 (fatturato specifico 2022-2024: illegittimo); delibera 408/2025."
+  },
+  "R4": {
+   "titolo": "certificazioni come requisito di partecipazione",
+   "gravita": "media",
+   "norma": "L'art. 100, c. 12 elenca tassativamente i requisiti speciali; le certificazioni di qualità e ambientali possono valere come criterio premiale o per ridurre la garanzia.",
+   "anac": "delibera 284/2025 (ISO 9001 e 14001), parere 345/2025 (quattro certificazioni), delibera 408/2025 (ISO 9001, 14001, 45001).",
+   "contrasto": "Una parte dei TAR riconosce alla stazione appaltante più discrezionalità. Per la certificazione ambientale conta anche quale decreto CAM si applica: ANAC (delibera 284/2025) ricorda che i CAM rifiuti del 7 aprile 2025 la prevedono come criterio premiale; alcuni disciplinari la richiamano come criterio di selezione dei CAM del 23 giugno 2022. Rilievo da valutare."
+  },
+  "R5": {
+   "titolo": "beni o sedi da possedere già in gara (cantiere, deposito, sede operativa, mezzi)",
+   "gravita": "alta",
+   "norma": "La disponibilità di beni strumentali può essere chiesta come impegno per l'esecuzione, non come requisito di partecipazione già posseduto.",
+   "anac": "delibera 284/2025 (cantiere-deposito e mezzi già in gara), parere 593/2024 (sede operativa disponibile al momento della domanda)."
+  },
+  "R6": {
+   "titolo": "vincolo territoriale come requisito",
+   "gravita": "media",
+   "norma": "La vicinanza territoriale può essere un elemento premiale proporzionato o un obbligo di esecuzione, non una condizione di partecipazione.",
+   "anac": "delibera 284/2025 (clausola territoriale), parere 593/2024; parere 244/2026 sul criterio dei 70 km."
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "nis2-misure-base",
+ "nome": "NIS2 – misure di sicurezza di base (ACN)",
+ "descrizione": "Piano di adeguamento o gap analysis sulle misure di sicurezza di base del decreto NIS (d.lgs. 138/2024, artt. 23-24): determinazione ACN 379907/2025 (dal 15 gennaio 2026, integrata dalla 127434/2026), organizzata nelle sei funzioni del Framework nazionale. Le categorie (es. PR.AT) si riconoscono dal codice. Per il CISO / referente per la cybersicurezza.",
+ "dominio": "pa",
+ "categoria": "digitale",
+ "ruoli": [
+  "ciso"
+ ],
+ "famiglia": "NIS2",
+ "estrazione": "forma",
+ "fonte": "https://www.assolombarda.it/servizi/industria-innovazione-e-qualita/documenti/determinazione-acn-n-379907",
+ "versione": "379907/2025",
+ "sezioni": [
+  {
+   "chiave": "govern",
+   "titolo": "GOVERN (GV) – Governo",
+   "riconosci": "\\bGOVERN\\b|\\bGV\\.[A-Z]{2}\\b|\\bGOVERNO\\b|GOVERNANCE"
+  },
+  {
+   "chiave": "identify",
+   "titolo": "IDENTIFY (ID) – Identificare",
+   "riconosci": "\\bIDENTIFY\\b|\\bID\\.(AM|RA|IM)\\b|IDENTIFICA"
+  },
+  {
+   "chiave": "protect",
+   "titolo": "PROTECT (PR) – Proteggere",
+   "riconosci": "\\bPROTECT\\b|\\bPR\\.[A-Z]{2}\\b|PROTEGG|PROTEZIONE"
+  },
+  {
+   "chiave": "detect",
+   "titolo": "DETECT (DE) – Rilevare",
+   "riconosci": "\\bDETECT\\b|\\bDE\\.[A-Z]{2}\\b|RILEVA"
+  },
+  {
+   "chiave": "respond",
+   "titolo": "RESPOND (RS) – Rispondere",
+   "riconosci": "\\bRESPOND\\b|\\bRS\\.[A-Z]{2}\\b|RISPOND|RISPOSTA"
+  },
+  {
+   "chiave": "recover",
+   "titolo": "RECOVER (RC) – Ripristinare",
+   "riconosci": "\\bRECOVER\\b|\\bRC\\.[A-Z]{2}\\b|RIPRISTIN|RECUPER"
+  }
+ ],
+ "nota": "Le sei funzioni sono quelle del Framework nazionale richiamato dalla determinazione; l'elenco delle categorie di ciascun allegato (1 per i soggetti importanti, 2 per gli essenziali) va riscontrato sull'allegato pertinente."
+}

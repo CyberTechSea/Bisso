@@ -1,0 +1,10 @@
+{
+ "titolo": "Manoscritto fittizio: Patella caerulea e acidificazione",
+ "modalita": "revisore",
+ "documenti": {
+  "MS": {"titolo": "Manoscritto in revisione", "file": "manoscritto.md", "ruolo": "manoscritto"}
+ },
+ "rilevatori": ["statistiche", "rinvii", "bibliografia"],
+ "fonti": {"cache": "cache_fonti", "offline": true},
+ "rilievi": []
+}

@@ -1,0 +1,1 @@
+{"stato": 200, "url": "https://api.crossref.org/works", "parametri": {"filter": "updates:10.5555/bisso.demo.002", "rows": 20}, "dati": {"message": {"items": [{"DOI": "10.5555/bisso.demo.002r", "update-to": [{"DOI": "10.5555/bisso.demo.002", "type": "retraction", "source": "retraction-watch"}]}]}}, "consultata": "2026-11-27T00:49:01+00:00"}

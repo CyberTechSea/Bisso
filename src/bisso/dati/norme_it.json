@@ -1,0 +1,185 @@
+{
+ "_nota": "Conoscenza di base sulle norme italiane usata dal rilevatore «norme». Ogni voce dichiara la fonte e se è stata riscontrata dal vivo; le voci con verificato_online=false vanno confermate su Normattiva prima di usarle in un atto.",
+ "dlgs:50/2016": {
+  "titolo": "Codice dei contratti pubblici (2016)",
+  "abrogato_dal": "2023-07-01",
+  "abrogato_da": "d.lgs. 31 marzo 2023, n. 36, art. 226, comma 1",
+  "verificato_online": false
+ },
+ "dlgs:36/2023": {
+  "titolo": "Codice dei contratti pubblici",
+  "in_vigore_dal": "2023-04-01",
+  "efficace_dal": "2023-07-01",
+  "urn": "urn:nir:stato:decreto.legislativo:2023-03-31;36",
+  "verificato_online": true
+ },
+ "dlgs:152/2006": {
+  "titolo": "Norme in materia ambientale",
+  "urn": "urn:nir:stato:decreto.legislativo:2006-04-03;152",
+  "verificato_online": false
+ },
+ "dlgs:190/2010": {
+  "titolo": "Attuazione della direttiva 2008/56/CE (strategia per l'ambiente marino)",
+  "urn": "urn:nir:stato:decreto.legislativo:2010-10-13;190",
+  "verificato_online": false
+ },
+ "dlgs:138/2024": {
+  "titolo": "Decreto NIS: recepimento della direttiva (UE) 2022/2555",
+  "urn": "urn:nir:stato:decreto.legislativo:2024-09-04;138",
+  "in_vigore_dal": "2024-10-16",
+  "gu": "GU n. 230 del 1 ottobre 2024",
+  "ruoli": [
+   "ciso"
+  ],
+  "fonte": "https://www.normattiva.it/eli/id/2024/10/01/24G00155/ORIGINAL",
+  "verificato_online": true
+ },
+ "dlgs:65/2018": {
+  "titolo": "Attuazione della direttiva (UE) 2016/1148 (prima direttiva NIS)",
+  "urn": "urn:nir:stato:decreto.legislativo:2018-05-18;65",
+  "abrogato_dal": "2024-10-16",
+  "abrogato_da": "d.lgs. 4 settembre 2024, n. 138 (decreto NIS)",
+  "ruoli": [
+   "ciso"
+  ],
+  "fonte": "https://www.dirittobancario.it/?p=118971",
+  "verificato_online": false
+ },
+ "legge:90/2024": {
+  "titolo": "Rafforzamento della cybersicurezza nazionale e reati informatici",
+  "urn": "urn:nir:stato:legge:2024-06-28;90",
+  "in_vigore_dal": "2024-07-17",
+  "gu": "GU n. 153 del 2 luglio 2024",
+  "ruoli": [
+   "ciso"
+  ],
+  "nota": "art. 1: segnalazione entro 24 ore e notifica completa entro 72 ore; art. 8: struttura e referente per la cybersicurezza, individuabili nell'ufficio e nel RTD di cui all'art. 17 CAD",
+  "fonte": "https://www.normattiva.it/eli/id/2024/07/02/24G00108/CONSOLIDATED/20251010",
+  "verificato_online": true
+ },
+ "dl:105/2019": {
+  "titolo": "Perimetro di sicurezza nazionale cibernetica",
+  "urn": "urn:nir:stato:decreto.legge:2019-09-21;105",
+  "convertito_da": "l. 18 novembre 2019, n. 133",
+  "ruoli": [
+   "ciso"
+  ],
+  "fonte": "https://www.normattiva.it/eli/stato/LEGGE/2024/06/28/90/ORIGINAL",
+  "verificato_online": false
+ },
+ "dl:82/2021": {
+  "titolo": "Architettura nazionale di cybersicurezza e istituzione dell'ACN",
+  "urn": "urn:nir:stato:decreto.legge:2021-06-14;82",
+  "ruoli": [
+   "ciso"
+  ],
+  "verificato_online": false
+ },
+ "dlgs:82/2005": {
+  "titolo": "Codice dell'amministrazione digitale (CAD)",
+  "urn": "urn:nir:stato:decreto.legislativo:2005-03-07;82",
+  "ruoli": [
+   "rtd"
+  ],
+  "nota": "art. 17: Responsabile per la transizione al digitale; art. 71: linee guida AgID",
+  "verificato_online": false
+ },
+ "dl:179/2012": {
+  "titolo": "Ulteriori misure urgenti per la crescita del Paese",
+  "urn": "urn:nir:stato:decreto.legge:2012-10-18;179",
+  "convertito_da": "l. 17 dicembre 2012, n. 221",
+  "ruoli": [
+   "rtd"
+  ],
+  "nota": "art. 9, comma 7: obiettivi annuali di accessibilità entro il 31 marzo",
+  "fonte": "https://www.agid.gov.it/it/design-servizi/accessibilita/obiettivi-accessibilita.html",
+  "verificato_online": false
+ },
+ "legge:4/2004": {
+  "titolo": "Disposizioni per favorire l'accesso dei soggetti disabili agli strumenti informatici (legge Stanca)",
+  "urn": "urn:nir:stato:legge:2004-01-09;4",
+  "ruoli": [
+   "rtd"
+  ],
+  "verificato_online": false
+ },
+ "dlgs:106/2018": {
+  "titolo": "Attuazione della direttiva (UE) 2016/2102 sull'accessibilità dei siti web e delle applicazioni mobili degli enti pubblici",
+  "urn": "urn:nir:stato:decreto.legislativo:2018-08-10;106",
+  "ruoli": [
+   "rtd"
+  ],
+  "verificato_online": false
+ },
+ "dlgs:82/2022": {
+  "titolo": "Attuazione della direttiva (UE) 2019/882 sui requisiti di accessibilità dei prodotti e dei servizi",
+  "urn": "urn:nir:stato:decreto.legislativo:2022-05-27;82",
+  "ruoli": [
+   "rtd"
+  ],
+  "fonte": "https://www.agid.gov.it/it/design-servizi/accessibilita?page=0",
+  "verificato_online": false
+ },
+ "legge:132/2025": {
+  "titolo": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale",
+  "urn": "urn:nir:stato:legge:2025-09-23;132",
+  "in_vigore_dal": "2025-10-10",
+  "gu": "GU n. 223 del 25 settembre 2025",
+  "ruoli": [
+   "ia"
+  ],
+  "nota": "art. 14: uso dell'IA nella pubblica amministrazione; si interpreta conformemente al regolamento (UE) 2024/1689",
+  "fonte": "https://www.normattiva.it/eli/stato/LEGGE/2025/09/23/132/ORIGINAL",
+  "verificato_online": true
+ },
+ "_confusioni": {
+  "_nota": "Riferimenti che non corrispondono a un atto noto ma sono a un passo da uno che lo è: tipo d'atto sbagliato o numero e anno scambiati.",
+  "legge:138/2024": [
+   "dlgs:138/2024"
+  ],
+  "dl:138/2024": [
+   "dlgs:138/2024"
+  ],
+  "dlgs:90/2024": [
+   "legge:90/2024"
+  ],
+  "dl:90/2024": [
+   "legge:90/2024"
+  ],
+  "dlgs:132/2025": [
+   "legge:132/2025"
+  ],
+  "dl:132/2025": [
+   "legge:132/2025"
+  ],
+  "legge:82/2005": [
+   "dlgs:82/2005"
+  ],
+  "dl:82/2005": [
+   "dlgs:82/2005"
+  ],
+  "dlgs:82/2021": [
+   "dl:82/2021",
+   "dlgs:82/2005",
+   "dlgs:82/2022"
+  ],
+  "legge:82/2021": [
+   "dl:82/2021"
+  ],
+  "dlgs:4/2004": [
+   "legge:4/2004"
+  ],
+  "dlgs:105/2019": [
+   "dl:105/2019"
+  ],
+  "legge:105/2019": [
+   "dl:105/2019"
+  ],
+  "dlgs:179/2012": [
+   "dl:179/2012"
+  ],
+  "legge:106/2018": [
+   "dlgs:106/2018"
+  ]
+ }
+}

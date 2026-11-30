@@ -1,0 +1,163 @@
+{
+ "id": "anac-2021",
+ "nome": "ANAC 1/2021",
+ "descrizione": "Bando tipo ANAC n. 1/2021: disciplinare per servizi e forniture sopra soglia, procedura aperta telematica (delibera ANAC 773 del 24/11/2021).",
+ "dominio": "pa",
+ "categoria": "gare",
+ "famiglia": "ANAC bando tipo",
+ "estrazione": "numerata",
+ "fonte": "https://www.anticorruzione.it/documents/91439/b8225d6a-569f-4c0d-843b-b57b22b145bd",
+ "versione": "2021",
+ "sezioni": [
+  {
+   "chiave": "premesse",
+   "titolo": "Premesse",
+   "riconosci": "\\bPREMESS"
+  },
+  {
+   "chiave": "piattaforma",
+   "titolo": "Piattaforma telematica",
+   "riconosci": "PIATTAFORMA"
+  },
+  {
+   "chiave": "documentazione",
+   "titolo": "Documentazione di gara, chiarimenti e comunicazioni",
+   "riconosci": "DOCUMENTAZIONE DI GARA|CHIARIMENTI"
+  },
+  {
+   "chiave": "oggetto",
+   "titolo": "Oggetto dell'appalto, importo e suddivisione in lotti",
+   "riconosci": "\\bOGGETTO\\b"
+  },
+  {
+   "chiave": "soggetti",
+   "titolo": "Soggetti ammessi in forma singola e associata",
+   "riconosci": "SOGGETTI AMMESSI|CONDIZIONI DI PARTECIPAZIONE"
+  },
+  {
+   "chiave": "req_generali",
+   "titolo": "Requisiti generali",
+   "riconosci": "REQUISITI (DI ORDINE |D'ORDINE )?GENERAL"
+  },
+  {
+   "chiave": "req_speciali",
+   "titolo": "Requisiti speciali e mezzi di prova",
+   "riconosci": "REQUISITI (SPECIALI|DI ORDINE SPECIALE|D'ORDINE SPECIALE|DI IDONEIT|TECNIC|ECONOMIC)"
+  },
+  {
+   "chiave": "avvalimento",
+   "titolo": "Avvalimento",
+   "riconosci": "AVVALIMENTO"
+  },
+  {
+   "chiave": "subappalto",
+   "titolo": "Subappalto",
+   "riconosci": "SUBAPPALTO"
+  },
+  {
+   "chiave": "garanzia",
+   "titolo": "Garanzia provvisoria",
+   "riconosci": "GARANZIA"
+  },
+  {
+   "chiave": "sopralluogo",
+   "titolo": "Sopralluogo",
+   "riconosci": "SOPRALLUOGO"
+  },
+  {
+   "chiave": "anac",
+   "titolo": "Pagamento del contributo a favore dell'ANAC",
+   "riconosci": "CONTRIBUTO|\\bANAC\\b"
+  },
+  {
+   "chiave": "presentazione",
+   "titolo": "Modalità di presentazione dell'offerta",
+   "riconosci": "MODALIT[AÀ] DI PRESENTAZIONE|PRESENTAZIONE DELL"
+  },
+  {
+   "chiave": "soccorso",
+   "titolo": "Soccorso istruttorio",
+   "riconosci": "SOCCORSO ISTRUTTORIO"
+  },
+  {
+   "chiave": "busta_a",
+   "titolo": "Domanda di partecipazione e documentazione amministrativa",
+   "riconosci": "DOMANDA DI PARTECIPAZIONE|DOCUMENTAZIONE AMMINISTRATIVA|BUSTA A\\b"
+  },
+  {
+   "chiave": "busta_b",
+   "titolo": "Offerta tecnica",
+   "riconosci": "OFFERTA TECNICA|BUSTA B\\b"
+  },
+  {
+   "chiave": "busta_c",
+   "titolo": "Offerta economica",
+   "riconosci": "OFFERTA ECONOMICA|BUSTA C\\b"
+  },
+  {
+   "chiave": "criterio",
+   "titolo": "Criterio di aggiudicazione",
+   "riconosci": "CRITERI[OI] DI AGGIUDICAZIONE"
+  },
+  {
+   "chiave": "commissione",
+   "titolo": "Commissione giudicatrice",
+   "riconosci": "COMMISSIONE"
+  },
+  {
+   "chiave": "svolgimento",
+   "titolo": "Svolgimento delle operazioni di gara",
+   "riconosci": "SVOLGIMENTO|OPERAZIONI DI GARA"
+  },
+  {
+   "chiave": "verifica_amm",
+   "titolo": "Verifica della documentazione amministrativa",
+   "riconosci": "^VERIFICA (DELLA )?DOCUMENTAZIONE AMMINISTRATIVA"
+  },
+  {
+   "chiave": "apertura_bc",
+   "titolo": "Valutazione delle offerte tecniche ed economiche",
+   "riconosci": "APERTURA|VALUTAZIONE DELLE OFFERTE"
+  },
+  {
+   "chiave": "anomalia",
+   "titolo": "Verifica di anomalia delle offerte",
+   "riconosci": "ANOMALI"
+  },
+  {
+   "chiave": "aggiudicazione",
+   "titolo": "Aggiudicazione dell'appalto e stipula del contratto",
+   "riconosci": "AGGIUDICAZIONE DELL|STIPULA"
+  },
+  {
+   "chiave": "tracciabilita",
+   "titolo": "Obblighi relativi alla tracciabilità dei flussi finanziari",
+   "riconosci": "TRACCIABILIT"
+  },
+  {
+   "chiave": "clausola_sociale",
+   "titolo": "Clausola sociale e altre condizioni particolari di esecuzione",
+   "riconosci": "CLAUSOLA SOCIALE|CONDIZIONI PARTICOLARI"
+  },
+  {
+   "chiave": "codice_comportamento",
+   "titolo": "Codice di comportamento",
+   "riconosci": "CODICE DI COMPORTAMENTO"
+  },
+  {
+   "chiave": "accesso",
+   "titolo": "Accesso agli atti",
+   "riconosci": "ACCESSO AGLI ATTI"
+  },
+  {
+   "chiave": "controversie",
+   "titolo": "Definizione delle controversie",
+   "riconosci": "CONTROVERSIE"
+  },
+  {
+   "chiave": "dati",
+   "titolo": "Trattamento dei dati personali",
+   "riconosci": "DATI PERSONALI|PRIVACY"
+  }
+ ]
+}

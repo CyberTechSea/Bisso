@@ -1,0 +1,314 @@
+{
+ "_nota": "Atti non legislativi per i ruoli di RTD, CISO/referente per la cybersicurezza e referente IA: determinazioni ACN e AgID, Piano triennale, scadenze fissate dalle norme. Ogni voce indica la fonte consultata; 'verificato' è true solo se la fonte è il sito dell'autorità o la Gazzetta. Le voci con verificato=false vanno confermate prima di usarle in un atto.",
+ "aggiornato_al": "2026-11-28",
+ "determinazioni": {
+  "acn:164179/2025": {
+   "autorita": "ACN",
+   "data": "2025-04-14",
+   "oggetto": "Specifiche di base NIS (misure di sicurezza di base e incidenti significativi, allegati 1-4)",
+   "ruoli": [
+    "ciso"
+   ],
+   "sostituita_da": "acn:379907/2025",
+   "dal": "2026-01-15",
+   "fonte": "https://www.assolombarda.it/servizi/industria-innovazione-e-qualita/informazioni/direttiva-nis2-acn-pubblica-le-determinazioni-379887-e-379907",
+   "verificato": false
+  },
+  "acn:379907/2025": {
+   "autorita": "ACN",
+   "data": "2025-12-19",
+   "oggetto": "Specifiche di base NIS (artt. 23, 24, 25, 29 e 32 del decreto NIS), applicabile dal 15 gennaio 2026",
+   "ruoli": [
+    "ciso"
+   ],
+   "integrata_da": "acn:127434/2026",
+   "fonte": "https://www.dirittobancario.it/wp-content/uploads/2026/04/Determina-ACN-13-aprile-2026-n.-127434.pdf",
+   "verificato": false
+  },
+  "acn:127434/2026": {
+   "autorita": "ACN",
+   "data": "2026-04-13",
+   "oggetto": "Aggiorna e integra la determinazione 379907/2025: per i soggetti inseriti nel 2026 la notifica degli incidenti significativi di base decorre dal 1 gennaio 2027",
+   "ruoli": [
+    "ciso"
+   ],
+   "in_vigore_dal": "2026-04-30",
+   "fonte": "https://www.dirittobancario.it/wp-content/uploads/2026/04/Determina-ACN-13-aprile-2026-n.-127434.pdf",
+   "verificato": false
+  },
+  "acn:333017/2025": {
+   "autorita": "ACN",
+   "oggetto": "Portale ACN e servizi NIS",
+   "ruoli": [
+    "ciso"
+   ],
+   "sostituita_da": "acn:379887/2025",
+   "dal": "2025-12-31",
+   "fonte": "https://www.assolombarda.it/servizi/industria-innovazione-e-qualita/informazioni/direttiva-nis2-acn-pubblica-le-determinazioni-379887-e-379907",
+   "verificato": false
+  },
+  "acn:379887/2025": {
+   "autorita": "ACN",
+   "oggetto": "Portale ACN e servizi NIS",
+   "ruoli": [
+    "ciso"
+   ],
+   "sostituita_da": "acn:127437/2026",
+   "dal": null,
+   "nota_dal": "data di applicazione non riscontrata",
+   "fonte": "https://cms.law/it/ita/publication/pubblicate-le-nuove-determinazioni-acn-127434-2026-e-127437-2026",
+   "verificato": false
+  },
+  "acn:127437/2026": {
+   "autorita": "ACN",
+   "oggetto": "Portale ACN e servizi NIS (fornitori, categorizzazione delle attività)",
+   "ruoli": [
+    "ciso"
+   ],
+   "sostituita_da": "acn:314287/2026",
+   "dal": "2026-10-25",
+   "fonte": "https://cms.law/it/ita/publication/nis-la-nuova-determinazione-acn-n.-314287-2026-sulla-piattaforma-digitale.-novita-e-impatti-in-vista-della-registrazione-2027",
+   "verificato": false
+  },
+  "acn:314287/2026": {
+   "autorita": "ACN",
+   "oggetto": "Piattaforma digitale NIS; riferimento per la registrazione 1 gennaio – 28 febbraio 2027",
+   "ruoli": [
+    "ciso"
+   ],
+   "in_vigore_dal": "2026-10-25",
+   "fonte": "https://cms.law/it/ita/publication/nis-la-nuova-determinazione-acn-n.-314287-2026-sulla-piattaforma-digitale.-novita-e-impatti-in-vista-della-registrazione-2027",
+   "verificato": false
+  },
+  "agid:17/2025": {
+   "autorita": "AgID",
+   "data": "2025-02-17",
+   "oggetto": "Avvio della consultazione sulla bozza di Linee guida per l'adozione dell'IA nella PA",
+   "ruoli": [
+    "ia",
+    "rtd"
+   ],
+   "bozza": true,
+   "sostituita_da": "agid:169/2026",
+   "dal": "2026-11-09",
+   "fonte": "https://www.agid.gov.it/index.php/it/notizie/intelligenza-artificiale-in-consultazione-le-linee-guida-pa",
+   "verificato": true
+  },
+  "agid:169/2026": {
+   "autorita": "AgID",
+   "data": "2026-11-09",
+   "oggetto": "Linee guida per l'adozione di IA nella pubblica amministrazione (art. 71 CAD)",
+   "ruoli": [
+    "ia",
+    "rtd"
+   ],
+   "in_vigore_dal": "2026-11-09",
+   "fonte": "https://www.agid.gov.it/en/node/471",
+   "verificato": true
+  },
+  "agid:43/2026": {
+   "autorita": "AgID",
+   "oggetto": "Consultazione sulle Linee guida per lo sviluppo e per il procurement di sistemi di IA nella PA (12 marzo – 11 aprile 2026)",
+   "ruoli": [
+    "ia",
+    "rtd"
+   ],
+   "bozza": true,
+   "fonte": "https://www.agid.gov.it/index.php/it/notizie/linee-guida-su-ia-nella-pa-al-la-consultazione-pubblica-su-sviluppo-e-procurement",
+   "verificato": true
+  },
+  "agid:437/2019": {
+   "autorita": "AgID",
+   "oggetto": "Linee guida sull'accessibilità degli strumenti informatici (in vigore dal 10 gennaio 2020; testo aggiornato al 21/12/2022)",
+   "ruoli": [
+    "rtd"
+   ],
+   "in_vigore_dal": "2020-01-10",
+   "fonte": "https://www.agid.gov.it/it/design-servizi/accessibilita.html",
+   "verificato": true
+  },
+  "agid:117/2022": {
+   "autorita": "AgID",
+   "oggetto": "Linee guida sull'accessibilità per i soggetti privati che erogano servizi tramite siti web o app",
+   "ruoli": [
+    "rtd"
+   ],
+   "fonte": "https://www.agid.gov.it/index.php/it/agenzia/stampa-e-comunicazione/notizie/2022/05/06/accessibilita-emanate-linee-guida-i-privati",
+   "verificato": true
+  }
+ },
+ "piano_triennale": {
+  "edizione_vigente": [
+   2024,
+   2026
+  ],
+  "approvata": "2024-01-12",
+  "aggiornamenti": {
+   "2025": "2024-12-03",
+   "2026": "2025-09-04"
+  },
+  "disponibile_dal": {
+   "2025": "2025-01-23",
+   "2026": "2025-10-22"
+  },
+  "nota": "Edizione 2024-2026 approvata con DPCM 12 gennaio 2024; aggiornamento 2025 con DPCM 3 dicembre 2024; aggiornamento 2026 con DPCM del 4 settembre 2025, pubblicato il 22 ottobre 2025. AgID lavora all'edizione 2027-2029.",
+  "fonte": "https://www.agid.gov.it/sites/agid/files/2025-10/DPCM_di_approvazione_del_Piano_Triennale_2024-2026_Aggiornamento_2026.pdf",
+  "verificato": true
+ },
+ "scadenze": [
+  {
+   "id": "dichiarazione_accessibilita",
+   "ruoli": [
+    "rtd"
+   ],
+   "parole": "dichiarazion\\w* di accessibilit",
+   "giorno": 23,
+   "mese": 9,
+   "descrizione": "la dichiarazione di accessibilità si pubblica o aggiorna entro il 23 settembre di ogni anno, tramite form.agid.gov.it",
+   "fonte": "https://www.agid.gov.it/index.php/it/notizie/dichiarazione-di-accessibilita-ce-tempo-fino-al-23-settembre-la-pubblicazione",
+   "verificato": true
+  },
+  {
+   "id": "obiettivi_accessibilita",
+   "ruoli": [
+    "rtd"
+   ],
+   "parole": "obiettiv\\w* (annual\\w* )?di accessibilit",
+   "giorno": 31,
+   "mese": 3,
+   "descrizione": "gli obiettivi annuali di accessibilità si pubblicano entro il 31 marzo (art. 9, comma 7, d.l. 179/2012)",
+   "fonte": "https://www.agid.gov.it/it/design-servizi/accessibilita/obiettivi-accessibilita.html",
+   "verificato": true
+  }
+ ],
+ "termini_orari": [
+  {
+   "id": "prenotifica",
+   "ruoli": [
+    "ciso"
+   ],
+   "parole": "pre-?notifica|preallarme|pre-allarme|early warning|prima segnalazione|segnala\\w*",
+   "ore": 24,
+   "descrizione": "pre-notifica (decreto NIS, art. 25) e segnalazione (l. 90/2024, art. 1): entro 24 ore dalla conoscenza dell'incidente",
+   "fonte": "https://www.normattiva.it/eli/id/2024/07/02/24G00108/CONSOLIDATED/20251010",
+   "verificato": true
+  },
+  {
+   "id": "notifica_completa",
+   "ruoli": [
+    "ciso"
+   ],
+   "parole": "notifica (completa|integrativa)|notifica dell'incidente",
+   "ore": 72,
+   "descrizione": "notifica completa: entro 72 ore dal medesimo momento (l. 90/2024, art. 1; decreto NIS, art. 25)",
+   "fonte": "https://www.normattiva.it/eli/id/2024/07/02/24G00108/CONSOLIDATED/20251010",
+   "verificato": true
+  }
+ ],
+ "termini_giorni": [
+  {
+   "id": "relazione_finale",
+   "ruoli": [
+    "ciso"
+   ],
+   "parole": "relazione finale",
+   "giorni": 30,
+   "unita_ammesse": [
+    "un mese",
+    "1 mese",
+    "30 giorni",
+    "trenta giorni"
+   ],
+   "descrizione": "relazione finale sull'incidente significativo: entro un mese (decreto NIS, art. 25)",
+   "fonte": "https://www.cybersecurity360.it/?p=95404",
+   "verificato": false
+  },
+  {
+   "id": "interventi_risolutivi",
+   "ruoli": [
+    "ciso"
+   ],
+   "parole": "interventi risolutivi",
+   "giorni": 15,
+   "unita_ammesse": [
+    "15 giorni",
+    "quindici giorni"
+   ],
+   "descrizione": "interventi risolutivi indicati dall'ACN: senza ritardo e comunque entro 15 giorni dalla comunicazione (l. 90/2024, art. 2)",
+   "fonte": "https://www.dirittobancario.it/?p=114818",
+   "verificato": false
+  }
+ ],
+ "ue": {
+  "_nota": "Atti UE per ruolo. Esistenza e vigenza si controllano dal vivo sul registro Cellar (rilevatore «norme»): qui servono solo a dire a quale ruolo interessano.",
+  "32024R1689": {
+   "titolo": "Regolamento (UE) 2024/1689 sull'intelligenza artificiale (AI Act)",
+   "ruoli": [
+    "ia"
+   ]
+  },
+  "32022L2555": {
+   "titolo": "Direttiva (UE) 2022/2555 (NIS2)",
+   "ruoli": [
+    "ciso"
+   ]
+  },
+  "32016L1148": {
+   "titolo": "Direttiva (UE) 2016/1148 (NIS), abrogata dalla NIS2",
+   "ruoli": [
+    "ciso"
+   ]
+  },
+  "32024R2690": {
+   "titolo": "Regolamento di esecuzione (UE) 2024/2690 (requisiti tecnici NIS2 per alcuni settori)",
+   "ruoli": [
+    "ciso"
+   ]
+  },
+  "32016R0679": {
+   "titolo": "Regolamento (UE) 2016/679 (GDPR)",
+   "ruoli": [
+    "ciso",
+    "ia"
+   ]
+  },
+  "32016L2102": {
+   "titolo": "Direttiva (UE) 2016/2102 sull'accessibilità dei siti web e delle app degli enti pubblici",
+   "ruoli": [
+    "rtd"
+   ]
+  },
+  "32019L0882": {
+   "titolo": "Direttiva (UE) 2019/882 sui requisiti di accessibilità di prodotti e servizi",
+   "ruoli": [
+    "rtd"
+   ]
+  },
+  "32018D1523": {
+   "titolo": "Decisione di esecuzione (UE) 2018/1523: modello di dichiarazione di accessibilità",
+   "ruoli": [
+    "rtd"
+   ]
+  }
+ },
+ "programmi": [
+  {
+   "nome": "Piano triennale per l'informatica nella PA 2024-2026, aggiornamento 2026",
+   "autorita": "AgID; approvato con DPCM, pubblicato anche dal Dipartimento per la trasformazione digitale",
+   "ruoli": [
+    "rtd",
+    "ia",
+    "ciso"
+   ],
+   "fonte": "https://www.agid.gov.it/sites/agid/files/2025-10/DPCM_di_approvazione_del_Piano_Triennale_2024-2026_Aggiornamento_2026.pdf"
+  },
+  {
+   "nome": "Strategia italiana per l'intelligenza artificiale 2024-2026",
+   "autorita": "AgID e Dipartimento per la trasformazione digitale",
+   "ruoli": [
+    "ia"
+   ],
+   "fonte": "https://www.agid.gov.it/it/ambiti-intervento/intelligenza-artificiale"
+  }
+ ]
+}

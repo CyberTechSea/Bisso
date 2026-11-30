@@ -1,0 +1,196 @@
+{
+  "_nota": "Sorgenti pubbliche della sentinella. 'verificato' indica come e quando l'indirizzo è stato controllato; le sorgenti con verificato=false si provano al primo avvio e la dashboard dice se rispondono. 'intervallo_s' è la pausa minima fra due richieste allo stesso sito; 'massimo' il numero massimo di richieste per sito in una scansione.",
+  "sorgenti": [
+    {
+      "id": "anac_pvl",
+      "nome": "ANAC · pubblicità legale",
+      "tipo": "pvl",
+      "ambito": "contratti",
+      "url": "https://pubblicitalegale.anticorruzione.it/api/v0/avvisi-full-text",
+      "verificato": "usata a novembre 2026 per la validazione del rilevatore requisiti",
+      "intervallo_s": 2,
+      "massimo": 40
+    },
+    {
+      "id": "gu_sg",
+      "nome": "Gazzetta Ufficiale · serie generale",
+      "tipo": "rss",
+      "ambito": "norme",
+      "url": "https://www.gazzettaufficiale.it/rss/SG",
+      "verificato": "feed RSS 2.0 letto il 29/11/2026",
+      "intervallo_s": 3,
+      "massimo": 5
+    },
+    {
+      "id": "gu_s5",
+      "nome": "Gazzetta Ufficiale · 5ª serie (contratti)",
+      "tipo": "rss",
+      "ambito": "contratti",
+      "url": "https://www.gazzettaufficiale.it/rss/S5",
+      "verificato": "indirizzo dalla home della GU, 29/11/2026",
+      "intervallo_s": 3,
+      "massimo": 5
+    },
+    {
+      "id": "gu_s2",
+      "nome": "Gazzetta Ufficiale · 2ª serie (UE)",
+      "tipo": "rss",
+      "ambito": "norme",
+      "url": "https://www.gazzettaufficiale.it/rss/S2",
+      "verificato": "indirizzo dalla home della GU, 29/11/2026",
+      "intervallo_s": 3,
+      "massimo": 5
+    },
+    {
+      "id": "csirt",
+      "nome": "CSIRT Italia (ACN)",
+      "tipo": "rss",
+      "ambito": "cyber",
+      "url": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
+      "verificato": "indirizzo indicato dagli aggregatori di feed, da confermare al primo avvio",
+      "intervallo_s": 3,
+      "massimo": 5
+    },
+    {
+      "id": "cert_agid",
+      "nome": "CERT-AgID",
+      "tipo": "rss",
+      "ambito": "cyber",
+      "url": "https://cert-agid.gov.it/feed/",
+      "verificato": false,
+      "intervallo_s": 3,
+      "massimo": 5
+    },
+    {
+      "id": "cisa_kev",
+      "nome": "CISA · vulnerabilità sfruttate (KEV)",
+      "tipo": "kev",
+      "ambito": "cyber",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "verificato": "JSON letto il 29/11/2026 (1808 voci, versione 2026.11.27)",
+      "intervallo_s": 3,
+      "massimo": 3
+    }
+  ],
+  "temi": {
+    "contratti": {
+      "nome": "contratti pubblici",
+      "colore": "#ffb547",
+      "rx": "contratti pubblici|36/2023|appalt|stazion\\w* appaltant|\\bANAC\\b|anticorruzione|\\bgara\\b|disciplinare|bando tipo|\\bCIG\\b"
+    },
+    "nis": {
+      "nome": "NIS e cybersicurezza",
+      "colore": "#ff7a70",
+      "rx": "\\bNIS\\b|NIS ?2|138/2024|cyber|sicurezza informatica|perimetro di sicurezza|90/2024|incident\\w* significativ|\\bACN\\b|CSIRT"
+    },
+    "vulnerabilita": {
+      "nome": "vulnerabilità e minacce",
+      "colore": "#ff4f9a",
+      "rx": "CVE-\\d{4}-\\d+|vulnerabilit|sfruttament|ransomware|phishing|malware|exploit|aggiornament\\w* di sicurezza"
+    },
+    "ia": {
+      "nome": "intelligenza artificiale",
+      "colore": "#c79bff",
+      "rx": "intelligenza artificiale|2024/1689|AI Act|132/2025|algoritm|\\bIA\\b"
+    },
+    "digitale": {
+      "nome": "PA digitale (CAD, AgID)",
+      "colore": "#5ccbe0",
+      "rx": "82/2005|amministrazione digitale|\\bAgID\\b|AGID|Italia digitale|transizione digitale|Piano triennale|cloud|interoperabilit|PagoPA|\\bSPID\\b|\\bCIE\\b"
+    },
+    "accessibilita": {
+      "nome": "accessibilità",
+      "colore": "#7fdb8a",
+      "rx": "accessibilit|4/2004|106/2018"
+    },
+    "dati": {
+      "nome": "protezione dei dati",
+      "colore": "#9ab6ff",
+      "rx": "protezione dei dati|2016/679|GDPR|Garante per la protezione|196/2003"
+    },
+    "ricerca": {
+      "nome": "università e ricerca",
+      "colore": "#e8d97a",
+      "rx": "ricerca|enti pubblici di ricerca|\\bEPR\\b|universit|\\bMUR\\b|PNRR"
+    }
+  },
+  "osservatorio": {
+    "_nota": "Pannelli dal vivo. 'polso': una richiesta HEAD al minuto per sito, solo mentre la pagina è aperta. 'satelliti': CelesTrak chiede di non scaricare lo stesso gruppo più di una volta ogni 2 ore; la cache lo garantisce.",
+    "sede": {
+      "nome": "SZN · Napoli",
+      "lat": 40.8359,
+      "lon": 14.2488
+    },
+    "luoghi": {
+      "www.gazzettaufficiale.it": [
+        "Roma",
+        41.9028,
+        12.4964
+      ],
+      "pubblicitalegale.anticorruzione.it": [
+        "Roma",
+        41.9028,
+        12.4964
+      ],
+      "www.acn.gov.it": [
+        "Roma",
+        41.9028,
+        12.4964
+      ],
+      "cert-agid.gov.it": [
+        "Roma",
+        41.9028,
+        12.4964
+      ],
+      "www.cisa.gov": [
+        "Washington",
+        38.9072,
+        -77.0369
+      ],
+      "celestrak.org": [
+        "Columbus (Ohio)",
+        39.9612,
+        -82.9988
+      ]
+    },
+    "polso": [
+      [
+        "ACN",
+        "https://www.acn.gov.it/"
+      ],
+      [
+        "AgID",
+        "https://www.agid.gov.it/"
+      ],
+      [
+        "ANAC",
+        "https://www.anticorruzione.it/"
+      ],
+      [
+        "Gazzetta Ufficiale",
+        "https://www.gazzettaufficiale.it/"
+      ],
+      [
+        "CERT-AgID",
+        "https://cert-agid.gov.it/"
+      ],
+      [
+        "GARR",
+        "https://www.garr.it/"
+      ],
+      [
+        "SZN",
+        "https://www.szn.it/"
+      ]
+    ],
+    "satelliti": {
+      "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=json",
+      "validita_h": 2
+    },
+    "notizie": [
+      "csirt",
+      "cert_agid",
+      "cisa_kev"
+    ]
+  }
+}

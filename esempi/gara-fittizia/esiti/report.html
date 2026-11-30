@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BISSO · Gara fittizia: backup gestito e connettività (ERE)</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121619);--card:light-dark(#fff,#1b2125);--ink:light-dark(#1d2428,#e6e9ea);--mute:light-dark(#5d676d,#9aa5ab);--line:light-dark(#dcd8cf,#2d363b);--acc:light-dark(#0f5f73,#6cc3d5);--ko:light-dark(#b3261e,#ff7a70);--ok:light-dark(#1e7a46,#7fdb8a);--mark:light-dark(#ffe58a,#6b5a12)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:28px 18px 70px}h1{font:600 27px/1.2 Georgia,serif;margin:4px 0}h2{font:600 19px/1.3 Georgia,serif;margin:38px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin:0 0 16px}.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.kpi div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi b{display:block;font:600 26px/1.1 ui-monospace,Menlo,monospace}.kpi span{color:var(--mute);font-size:13px}.kpi .r b{color:var(--ko)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);font-size:14px}th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mute)}
+td.n{text-align:right;font-family:ui-monospace,Menlo,monospace;white-space:nowrap}.crit{background:var(--ko);color:#fff;border-radius:3px;padding:1px 6px;font-size:12px}
+.cop{color:var(--ok);font-weight:600}.nt{color:var(--ko);font-weight:600}.con{color:#b26a00;font-weight:600}
+.ril{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}.ril h3{margin:4px 0;font-size:16px}
+.tag{display:inline-block;font:600 11px/1 ui-monospace,Menlo,monospace;padding:4px 6px;border:1px solid var(--line);border-radius:4px;color:var(--mute);margin-right:4px}
+.cit{font-size:13px;border-left:3px solid var(--line);padding:4px 10px;margin:6px 0;color:var(--mute)}mark{background:var(--mark);color:inherit}
+.hm td{text-align:center;font-family:ui-monospace,Menlo,monospace}.note{font-size:13px;color:var(--mute)}code{font-size:13px}
+@media print{.ril{break-inside:avoid}}
+</style></head><body><main>
+<p class="sub">BISSO 0.15.0 · 30/11/2026 · livello normalizzato · ancore (numeri e negazioni) sì</p>
+<h1>Gara fittizia: backup gestito e connettività (ERE)</h1>
+<p class="sub">multiplo · 3 documenti. Un rilievo è verificato solo se ogni citazione esiste nel testo e ogni assenza è confermata. Nessun punteggio globale: le violazioni critiche non si compensano.</p>
+<div class="kpi"><div class="r"><b>6</b><span>vincoli critici nel documento principale</span></div><div class="r"><b>0</b><span>vincoli critici negli altri documenti del fascicolo</span></div><div><b>9/10</b><span>rilievi verificati</span></div><div><b>0</b><span>osservazioni di terzi messe alla prova</span></div><div><b>0 · 0 · 0</b><span>controlli esterni: conformi · difformi · non consultati</span></div><div><b>1</b><span>proposte respinte (prove inesistenti)</span></div></div>
+
+<h2>Documenti e ruoli</h2>
+<div class="scroll"><table><tr><th>Id</th><th>Documento</th><th>Ruolo</th><th class="n">Pagine</th><th>Note</th></tr>
+<tr><td><code>CAP</code></td><td>Capitolato tecnico dell&#39;Ente</td><td>Riferimento (norme, capitolati, piani, letteratura caricata)</td><td class="n">1</td><td></td></tr><tr><td><code>ALFA</code></td><td>Offerta Alfa Servizi</td><td>offerta</td><td class="n">1</td><td></td></tr><tr><td><code>BETA</code></td><td>Offerta Beta Cloud</td><td>offerta</td><td class="n">1</td><td></td></tr></table></div>
+
+<h2>Percorso di revisione</h2>
+<p class="note">Ordine consigliato: prima i vincoli critici verificati, poi per gravità e tipo. I respinti sono in fondo: le loro prove non esistono nel testo. Ogni rilievo appartiene al documento della sua prima prova (l'affermazione messa in discussione).</p>
+<h3 style="margin:18px 0 6px">Documento principale e allegati <span class="note">(10)</span></h3>
+<div class="scroll"><table><tr><th>#</th><th>Rilievo</th><th>Tipo</th><th>Gravità</th><th>Esito</th></tr>
+<tr><td class="n">1</td><td><a href="#CO-S-ALFA"><b>CO-S-ALFA</b></a> Alfa: totale dell&#39;offerta economica: la somma non torna</td><td>Incoerenza numerica</td><td>alta</td>
+<td><span class="crit">critico</span> · controprova ✓</td></tr><tr><td class="n">2</td><td><a href="#A1"><b>A1</b></a> Alfa promette il ripristino in 4 ore e, poco dopo, in 8 ore lavorative</td><td>Contraddizione</td><td>alta</td>
+<td><span class="crit">critico</span> · controprova ✓</td></tr><tr><td class="n">3</td><td><a href="#RQ-R1-BETA"><b>RQ-R1-BETA</b></a> BETA: requisito «Backup giornaliero, conservazione 30 giorni» non trovato</td><td>Requisito non coperto</td><td>alta</td>
+<td><span class="crit">critico</span> · controprova ✓</td></tr><tr><td class="n">4</td><td><a href="#RQ-R3-ALFA"><b>RQ-R3-ALFA</b></a> ALFA: requisito «Notifica incidenti entro 24 ore (NIS2)» non trovato</td><td>Requisito non coperto</td><td>alta</td>
+<td><span class="crit">critico</span> · controprova ✓</td></tr><tr><td class="n">5</td><td><a href="#RQ-R4-BETA"><b>RQ-R4-BETA</b></a> BETA: requisito «Responsabile del trattamento (art. 28 GDPR)» non trovato</td><td>Requisito non coperto</td><td>alta</td>
+<td><span class="crit">critico</span> · controprova ✓</td></tr><tr><td class="n">6</td><td><a href="#RQ-R5-BETA"><b>RQ-R5-BETA</b></a> BETA: requisito «Durata 36 mesi» non trovato</td><td>Requisito non coperto</td><td>alta</td>
+<td><span class="crit">critico</span> · controprova ✓</td></tr><tr><td class="n">7</td><td><a href="#A2"><b>A2</b></a> Beta limita le penali al 2% del canone annuo</td><td>Clausola sfavorevole</td><td>media</td>
+<td>verificato · controprova ✓</td></tr><tr><td class="n">8</td><td><a href="#A3"><b>A3</b></a> Alfa: gli indirizzi IP pubblici restano del fornitore</td><td>Dipendenza implicita</td><td>media</td>
+<td>verificato · controprova ✓</td></tr><tr><td class="n">9</td><td><a href="#RV1"><b>RV1</b></a> ALFA: Allegato 3 citato ma non caricato nel fascicolo</td><td>Rinvio pendente</td><td>bassa</td>
+<td>verificato · da verificare · controprova ✓</td></tr><tr><td class="n">10</td><td><a href="#M1"><b>M1</b></a> Beta garantisce il ripristino in 2 ore (proposta di esempio volutamente errata)</td><td>Contraddizione</td><td>alta</td>
+<td>respinto</td></tr>
+</table></div>
+
+<h2>Tracciabilità dei requisiti</h2>
+<div class="scroll"><table class="hm"><tr><th style="text-align:left">Requisito</th><th>ALFA</th><th>BETA</th></tr>
+<tr><td style="text-align:left;font-family:inherit"><b>R1</b> Backup giornaliero, conservazione 30 giorni</td>
+<td><span class="cop" title="backup giornaliero con conservazione di 30 giorni">coperto</span></td><td><span class="nt" title="">non trovato</span></td></tr><tr><td style="text-align:left;font-family:inherit"><b>R2</b> Ripristino entro 4 ore</td>
+<td><span class="con" title="ripristino dei dati avviene entro 4 ore dalla segnalazione">contraddetto</span></td><td><span class="cop" title="ripristino dei dati avviene entro 4 ore dalla segnalazione">coperto</span></td></tr><tr><td style="text-align:left;font-family:inherit"><b>R3</b> Notifica incidenti entro 24 ore (NIS2)</td>
+<td><span class="nt" title="">non trovato</span></td><td><span class="cop" title="notifica gli incidenti di sicurezza all&#39;Ente entro 24 ore">coperto</span></td></tr><tr><td style="text-align:left;font-family:inherit"><b>R4</b> Responsabile del trattamento (art. 28 GDPR)</td>
+<td><span class="cop" title="responsabile del trattamento ai sensi dell&#39;art. 28 GDPR">coperto</span></td><td><span class="nt" title="">non trovato</span></td></tr><tr><td style="text-align:left;font-family:inherit"><b>R5</b> Durata 36 mesi</td>
+<td><span class="cop" title="Durata del contratto: 36 mesi">coperto</span></td><td><span class="nt" title="">non trovato</span></td></tr><tr><td style="text-align:left;font-family:inherit"><b>R6</b> Restituzione dei dati in formato aperto</td>
+<td><span class="cop" title="dati sono restituiti in formato aperto">coperto</span></td><td><span class="cop" title="restituzione dei dati in formato aperto">coperto</span></td></tr>
+</table></div><p class="note">coperto = una formulazione attesa è nel testo · non trovato = nessuna formulazione attesa, da leggere · contraddetto = un rilievo verificato lo smentisce.</p>
+
+<h2>Documenti collegati da rilievi verificati</h2>
+<div class="scroll"><table class="hm"><tr><th></th><th>CAP</th><th>ALFA</th><th>BETA</th></tr>
+<tr><th>CAP</th><td style="background:color-mix(in srgb, var(--acc) 12%, transparent)" title="A1">1</td><td style="background:color-mix(in srgb, var(--acc) 12%, transparent)" title="A1">1</td><td style="background:color-mix(in srgb, var(--acc) 0%, transparent)" title=""></td></tr><tr><th>ALFA</th><td style="background:color-mix(in srgb, var(--acc) 12%, transparent)" title="A1">1</td><td style="background:color-mix(in srgb, var(--acc) 60%, transparent)" title="A1, A3, RV1, CO-S-ALFA, RQ-R3-ALFA">5</td><td style="background:color-mix(in srgb, var(--acc) 0%, transparent)" title=""></td></tr><tr><th>BETA</th><td style="background:color-mix(in srgb, var(--acc) 0%, transparent)" title=""></td><td style="background:color-mix(in srgb, var(--acc) 0%, transparent)" title=""></td><td style="background:color-mix(in srgb, var(--acc) 48%, transparent)" title="A2, RQ-R1-BETA, RQ-R4-BETA, RQ-R5-BETA">4</td></tr>
+</table></div><p class="note">Diagonale: rilievi interni a un documento. Fuori diagonale: rilievi che mettono in relazione due documenti. Passa il puntatore su una cella per gli identificativi.</p>
+
+<h2>Rilievi e prove</h2>
+<div class="ril" id="CO-S-ALFA"><span class="tag">CO-S-ALFA</span><span class="tag">Incoerenza numerica</span><span class="tag">alta</span><span class="tag">rilevatore:conti</span><span class="crit">critico</span>
+<h3>Alfa: totale dell&#39;offerta economica: la somma non torna</h3><p>Somma delle voci 148,200.00, totale dichiarato 146,200.00.</p>
+
+<div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>…orni. ## 6. durata durata del contratto: 36 mesi. ## 7. offerta economica (iva esclusa) - <mark>canone backup gestito: 96.000,00 €</mark> - connettività di sede: 39.600,00 € - attivazione e migrazione: 12.600,00 € - totale offe…</div><div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>…to: 36 mesi. ## 7. offerta economica (iva esclusa) - canone backup gestito: 96.000,00 € - <mark>connettività di sede: 39.600,00 €</mark> - attivazione e migrazione: 12.600,00 € - totale offerta: 146.200,00 € allegato 1 - schem…</div><div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>… (iva esclusa) - canone backup gestito: 96.000,00 € - connettività di sede: 39.600,00 € - <mark>attivazione e migrazione: 12.600,00 €</mark> - totale offerta: 146.200,00 € allegato 1 - schema di offerta economica: compilato second…</div><div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>…96.000,00 € - connettività di sede: 39.600,00 € - attivazione e migrazione: 12.600,00 € - <mark>totale offerta: 146.200,00 €</mark> allegato 1 - schema di offerta economica: compilato secondo il modello dell&#x27;ente.</div>
+</div><div class="ril" id="A1"><span class="tag">A1</span><span class="tag">Contraddizione</span><span class="tag">alta</span><span class="tag">analista</span><span class="crit">critico</span>
+<h3>Alfa promette il ripristino in 4 ore e, poco dopo, in 8 ore lavorative</h3><p>La sezione 3 garantisce il ripristino entro 4 ore in qualunque giorno; i livelli di servizio dicono 8 ore lavorative. Fa fede quale?</p>
+
+<div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>… backup giornaliero con conservazione di 30 giorni su due siti distinti. ## 3. ripristino <mark>il ripristino dei dati avviene entro 4 ore dalla segnalazione</mark>, in qualunque giorno dell&#x27;anno. ## 4. livelli di servizio tempo di ripristino: 8 ore lavo…</div><div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>… entro 4 ore dalla segnalazione, in qualunque giorno dell&#x27;anno. ## 4. livelli di servizio <mark>tempo di ripristino: 8 ore lavorative dalla segnalazione</mark>. le condizioni di assistenza sono descritte nell&#x27;allegato 3. gli indirizzi ip pubblici de…</div><div class="cit"><b>Capitolato tecnico dell&#39;Ente</b> · normalizzato<br>…ta. ## 2. requisiti minimi - r1. backup giornaliero con conservazione di 30 giorni. - r2. <mark>ripristino dei dati entro 4 ore dalla segnalazione</mark>. - r3. notifica degli incidenti di sicurezza all&#x27;ente entro 24 ore dalla rilevazione, com…</div>
+</div><div class="ril" id="RQ-R1-BETA"><span class="tag">RQ-R1-BETA</span><span class="tag">Requisito non coperto</span><span class="tag">alta</span><span class="tag">rilevatore:tracciabilita</span><span class="crit">critico</span>
+<h3>BETA: requisito «Backup giornaliero, conservazione 30 giorni» non trovato</h3><p>Nessuna delle formulazioni attese compare in BETA: «backup giornaliero con conservazione di 30 giorni». «Non trovato» non vuol dire «assente»: va letto.</p>
+
+
+<div class="cit">∅ «backup giornaliero con conservazione di 30 giorni» non compare in BETA</div></div><div class="ril" id="RQ-R3-ALFA"><span class="tag">RQ-R3-ALFA</span><span class="tag">Requisito non coperto</span><span class="tag">alta</span><span class="tag">rilevatore:tracciabilita</span><span class="crit">critico</span>
+<h3>ALFA: requisito «Notifica incidenti entro 24 ore (NIS2)» non trovato</h3><p>Nessuna delle formulazioni attese compare in ALFA: «notifica gli incidenti di sicurezza all&#39;Ente entro 24 ore»; «notifica degli incidenti di sicurezza». «Non trovato» non vuol dire «assente»: va letto.</p>
+
+
+<div class="cit">∅ «notifica gli incidenti di sicurezza all&#39;Ente entro 24 ore» non compare in ALFA</div><div class="cit">∅ «notifica degli incidenti di sicurezza» non compare in ALFA</div></div><div class="ril" id="RQ-R4-BETA"><span class="tag">RQ-R4-BETA</span><span class="tag">Requisito non coperto</span><span class="tag">alta</span><span class="tag">rilevatore:tracciabilita</span><span class="crit">critico</span>
+<h3>BETA: requisito «Responsabile del trattamento (art. 28 GDPR)» non trovato</h3><p>Nessuna delle formulazioni attese compare in BETA: «responsabile del trattamento ai sensi dell&#39;art. 28 GDPR». «Non trovato» non vuol dire «assente»: va letto.</p>
+
+
+<div class="cit">∅ «responsabile del trattamento ai sensi dell&#39;art. 28 GDPR» non compare in BETA</div></div><div class="ril" id="RQ-R5-BETA"><span class="tag">RQ-R5-BETA</span><span class="tag">Requisito non coperto</span><span class="tag">alta</span><span class="tag">rilevatore:tracciabilita</span><span class="crit">critico</span>
+<h3>BETA: requisito «Durata 36 mesi» non trovato</h3><p>Nessuna delle formulazioni attese compare in BETA: «Durata del contratto: 36 mesi»; «durata di 36 mesi». «Non trovato» non vuol dire «assente»: va letto.</p>
+
+
+<div class="cit">∅ «Durata del contratto: 36 mesi» non compare in BETA</div><div class="cit">∅ «durata di 36 mesi» non compare in BETA</div></div><div class="ril" id="A2"><span class="tag">A2</span><span class="tag">Clausola sfavorevole</span><span class="tag">media</span><span class="tag">analista</span>
+<h3>Beta limita le penali al 2% del canone annuo</h3><p>Un tetto così basso rende le penali poco dissuasive rispetto al requisito di ripristino.</p>
+
+<div class="cit"><b>Offerta Beta Cloud</b> · normalizzato<br>…i sicurezza all&#x27;ente entro 24 ore dalla rilevazione. le penali per ritardo nel ripristino <mark>non possono superare complessivamente il 2% del canone annuo</mark>. ## contratto il contratto ha una durata di 24 mesi, rinnovabile. alla cessazione è garan…</div>
+</div><div class="ril" id="A3"><span class="tag">A3</span><span class="tag">Dipendenza implicita</span><span class="tag">media</span><span class="tag">analista</span>
+<h3>Alfa: gli indirizzi IP pubblici restano del fornitore</h3><p>Cambiando fornitore la sede perde gli indirizzi: servizi esposti e regole firewall vanno rifatti. Il costo non è nell&#39;offerta.</p>
+
+<div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>…avorative dalla segnalazione. le condizioni di assistenza sono descritte nell&#x27;allegato 3. <mark>gli indirizzi ip pubblici della sede restano di proprietà di alfa servizi</mark> e vanno restituiti alla cessazione del contratto. ## 5. protezione dei dati alfa servizi …</div>
+</div><div class="ril" id="RV1"><span class="tag">RV1</span><span class="tag">Rinvio pendente</span><span class="tag">bassa</span><span class="tag">rilevatore:rinvii</span><span class="tag">da verificare</span>
+<h3>ALFA: Allegato 3 citato ma non caricato nel fascicolo</h3><p>Il testo rinvia all&#39;Allegato 3, che non è tra i documenti caricati: può essere un documento esterno (piattaforma, modulistica) o un allegato mancante.</p>
+
+<div class="cit"><b>Offerta Alfa Servizi</b> · normalizzato<br>…o. ## 4. livelli di servizio tempo di ripristino: 8 ore lavorative dalla segnalazione. le <mark>condizioni di assistenza sono descritte nell&#x27;allegato 3.</mark> gli indirizzi ip pubblici della sede restano di proprietà di alfa servizi e vanno restitu…</div>
+</div><div class="ril" id="M1"><span class="tag">M1</span><span class="tag">Contraddizione</span><span class="tag">alta</span><span class="tag">modello</span>
+<h3>Beta garantisce il ripristino in 2 ore (proposta di esempio volutamente errata)</h3><p>Esempio di proposta inventata: la citazione non esiste nel testo e il verificatore deve respingerla.</p>
+
+<div class="cit"><b>Offerta Beta Cloud</b> · <span class="nt">non trovata</span><br>«Il ripristino dei dati avviene entro 2 ore dalla segnalazione»<br>più simile: «ato. il ripristino dei dati avviene entro 4 ore dalla segnala»</div>
+</div>
+
+
+
+<h2>Controprova sul documento originale</h2>
+<p class="note">I risultati sono stati rimessi a confronto con i file originali per una seconda strada: impronta sha256 ricalcolata, testo riestratto con un estrattore indipendente, ogni citazione e ogni assenza ricercata di nuovo. Una prova ritrovata da entrambe le letture è robusta; una prova che la seconda lettura non ritrova dipende dall'estrazione e va guardata sull'originale.</p>
+<div class="kpi"><div><b>10/10</b><span>citazioni confermate alla lettera</span></div><div><b>0</b><span>confermate con tolleranza (differenze di estrazione)</span></div><div class=""><b>0</b><span>non ritrovate dalla seconda lettura</span></div><div><b>6/6</b><span>assenze confermate</span></div><div class=""><b>0</b><span>file cambiati dopo l'analisi</span></div></div>
+<div class="scroll"><table><tr><th>Documento</th><th>Seconda lettura</th><th>Impronta</th></tr><tr><td><code>CAP</code></td><td>rilettura del testo</td><td>uguale · <code>b07474ede9786d90</code></td></tr><tr><td><code>ALFA</code></td><td>rilettura del testo</td><td>uguale · <code>0374b8df668cb5c2</code></td></tr><tr><td><code>BETA</code></td><td>rilettura del testo</td><td>uguale · <code>2ecfef664dca84b7</code></td></tr></table></div>
+
+
+
+
+
+
+
+
+
+<h2>Somme ricalcolate</h2><div class="scroll"><table><tr><th>Somma</th><th>Calcolato</th><th>Dichiarato</th><th>Esito</th></tr>
+<tr><td>Alfa: totale dell&#39;offerta economica</td><td class="n">148,200.00</td><td class="n">146,200.00</td><td>non torna: scarto +2,000.00</td></tr><tr><td>Beta: totale dell&#39;offerta economica</td><td class="n">125,000.00</td><td class="n">125,000.00</td><td>torna</td></tr></table></div>
+
+<h2>Riproducibilità</h2>
+<div class="scroll"><table><tr><th>Documento</th><th>File</th><th>Impronta sha256</th></tr><tr><td>CAP · Capitolato tecnico dell&#39;Ente</td><td><code>capitolato.md</code></td><td><code>b07474ede9786d90…</code></td></tr><tr><td>ALFA · Offerta Alfa Servizi</td><td><code>offerta_alfa.md</code></td><td><code>0374b8df668cb5c2…</code></td></tr><tr><td>BETA · Offerta Beta Cloud</td><td><code>offerta_beta.md</code></td><td><code>2ecfef664dca84b7…</code></td></tr></table></div>
+<p class="note">BISSO 0.15.0 · Python 3.13.18 · la traccia completa degli eventi (traccia.jsonl) e i risultati (risultati.json) accompagnano questo report. Stessi file, stessa versione, stesse impostazioni: stessi esiti.</p>
+<h2>Limiti</h2><p class="note">La verifica garantisce che le prove esistono nel testo, non che l'interpretazione sia corretta. «Non trovato» non significa «assente». I test statistici sono domande per gli autori, non accuse. Non è un parere legale.</p>
+</main></body></html>
